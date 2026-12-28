@@ -29,6 +29,15 @@
 
 시험 생성에서 로컬 모델은 참고 이미지의 옷을 결과에 그대로 옮기는 경향을 보였고, 시트의 긴바지가 그리려는 의상과 겹치는 문제가 생겼습니다. 이에 로컬용 전신은 얼굴, 체형, 자세를 유지한 채 하의만 짧은 반바지로, 신발은 맨발로 바꾸어 모든 장면에 동일하게 썼습니다.
 
+| | GPT용 얼굴 시트 | GPT용 전신 시트 (긴바지) | 로컬용 얼굴 | 로컬용 전신 (반바지) |
+|---|---|---|---|---|
+| 하루 | <img src="refs/gpt/haru_face_sheet.webp" width="230" alt="하루 얼굴 시트, 세 방향"> | <img src="refs/gpt/haru_body_sheet.webp" width="230" alt="하루 전신 시트, 긴바지, 세 방향"> | <img src="refs/qwen21/haru_face.webp" width="95" alt="하루 얼굴 정면"> | <img src="refs/qwen21/haru_body_shorts.webp" width="55" alt="하루 전신 정면, 반바지"> |
+| 시아 | <img src="refs/gpt/sia_face_sheet.webp" width="230" alt="시아 얼굴 시트, 세 방향"> | <img src="refs/gpt/sia_body_sheet.webp" width="230" alt="시아 전신 시트, 긴바지, 세 방향"> | <img src="refs/qwen21/sia_face.webp" width="95" alt="시아 얼굴 정면"> | <img src="refs/qwen21/sia_body_shorts.webp" width="55" alt="시아 전신 정면, 반바지"> |
+| 모아 | <img src="refs/gpt/moa_face_sheet.webp" width="230" alt="모아 얼굴 시트, 세 방향"> | <img src="refs/gpt/moa_body_sheet.webp" width="230" alt="모아 전신 시트, 긴바지, 세 방향"> | <img src="refs/qwen21/moa_face.webp" width="95" alt="모아 얼굴 정면"> | <img src="refs/qwen21/moa_body_shorts.webp" width="55" alt="모아 전신 정면, 반바지"> |
+| 작화선생 | <img src="refs/gpt/teacher_face_sheet.webp" width="230" alt="작화선생 얼굴 시트, 세 방향"> | <img src="refs/gpt/teacher_body_sheet.webp" width="230" alt="작화선생 전신 시트, 긴바지, 세 방향"> | <img src="refs/qwen21/teacher_face.webp" width="95" alt="작화선생 얼굴 정면"> | <img src="refs/qwen21/teacher_body_shorts.webp" width="55" alt="작화선생 전신 정면, 반바지"> |
+
+로컬용은 같은 디자인의 정면 그림입니다. 여러 사람 장면에서는 전신을 한 장에 모은 [하루 · 모아](refs/qwen21/haru_moa_group_shorts.webp), [하루 · 모아 · 시아](refs/qwen21/haru_moa_sia_group_shorts.webp) 그림을 주었습니다.
+
 스타일 조건값을 따로 준 비교는 [이미지 생성 비교 갤러리](https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/)에 있습니다. 두 자료는 샘플, 프롬프트, ref가 달라 점수를 직접 견줄 수 없습니다.
 
 ## 비교할 때 주의할 점
