@@ -29,20 +29,22 @@
 
 시험 생성에서 로컬 모델은 참고 이미지의 옷을 결과에 그대로 옮기는 경향을 보였고, 시트의 긴바지가 그리려는 의상과 겹치는 문제가 생겼습니다. 이에 로컬용 전신은 얼굴, 체형, 자세를 유지한 채 하의만 짧은 반바지로, 신발은 맨발로 바꾸어 모든 장면에 동일하게 썼습니다.
 
-| | GPT용 얼굴 시트 | GPT용 전신 시트 (긴바지) | 로컬용 얼굴 | 로컬용 전신 (반바지) |
-|---|---|---|---|---|
-| 하루 | <img src="refs/gpt/haru_face_sheet.webp" width="230" alt="하루 얼굴 시트, 세 방향"> | <img src="refs/gpt/haru_body_sheet.webp" width="230" alt="하루 전신 시트, 긴바지, 세 방향"> | <img src="refs/qwen21/haru_face.webp" width="95" alt="하루 얼굴 정면"> | <img src="refs/qwen21/haru_body_shorts.webp" width="55" alt="하루 전신 정면, 반바지"> |
-| 시아 | <img src="refs/gpt/sia_face_sheet.webp" width="230" alt="시아 얼굴 시트, 세 방향"> | <img src="refs/gpt/sia_body_sheet.webp" width="230" alt="시아 전신 시트, 긴바지, 세 방향"> | <img src="refs/qwen21/sia_face.webp" width="95" alt="시아 얼굴 정면"> | <img src="refs/qwen21/sia_body_shorts.webp" width="55" alt="시아 전신 정면, 반바지"> |
-| 모아 | <img src="refs/gpt/moa_face_sheet.webp" width="230" alt="모아 얼굴 시트, 세 방향"> | <img src="refs/gpt/moa_body_sheet.webp" width="230" alt="모아 전신 시트, 긴바지, 세 방향"> | <img src="refs/qwen21/moa_face.webp" width="95" alt="모아 얼굴 정면"> | <img src="refs/qwen21/moa_body_shorts.webp" width="55" alt="모아 전신 정면, 반바지"> |
-| 작화선생 | <img src="refs/gpt/teacher_face_sheet.webp" width="230" alt="작화선생 얼굴 시트, 세 방향"> | <img src="refs/gpt/teacher_body_sheet.webp" width="230" alt="작화선생 전신 시트, 긴바지, 세 방향"> | <img src="refs/qwen21/teacher_face.webp" width="95" alt="작화선생 얼굴 정면"> | <img src="refs/qwen21/teacher_body_shorts.webp" width="55" alt="작화선생 전신 정면, 반바지"> |
+**두 모델의 ref는 같은 캐릭터 시트입니다. 다른 것은 전신의 하의와 신발뿐입니다.**
 
-로컬용은 같은 디자인의 정면 그림입니다. 여러 사람 장면에서는 전신을 한 장에 모은 [하루 · 모아](refs/qwen21/haru_moa_group_shorts.webp), [하루 · 모아 · 시아](refs/qwen21/haru_moa_sia_group_shorts.webp) 그림을 주었습니다.
+| | 얼굴 (두 모델에 같은 그림) | 전신 · GPT (긴바지, 운동화) | 전신 · 로컬 (반바지, 맨발) | GPT에 준 원본 시트 |
+|---|---|---|---|---|
+| 하루 | <img src="refs/qwen21/haru_face.webp" width="150" alt="하루 얼굴"> | <img src="refs/gpt/haru_body_front.webp" width="100" alt="하루 전신, 긴바지"> | <img src="refs/qwen21/haru_body_shorts.webp" width="100" alt="하루 전신, 반바지"> | [얼굴 세 방향](refs/gpt/haru_face_sheet.webp)<br>[전신 세 방향](refs/gpt/haru_body_sheet.webp) |
+| 시아 | <img src="refs/qwen21/sia_face.webp" width="150" alt="시아 얼굴"> | <img src="refs/gpt/sia_body_front.webp" width="100" alt="시아 전신, 긴바지"> | <img src="refs/qwen21/sia_body_shorts.webp" width="100" alt="시아 전신, 반바지"> | [얼굴 세 방향](refs/gpt/sia_face_sheet.webp)<br>[전신 세 방향](refs/gpt/sia_body_sheet.webp) |
+| 모아 | <img src="refs/qwen21/moa_face.webp" width="150" alt="모아 얼굴"> | <img src="refs/gpt/moa_body_front.webp" width="100" alt="모아 전신, 긴바지"> | <img src="refs/qwen21/moa_body_shorts.webp" width="100" alt="모아 전신, 반바지"> | [얼굴 세 방향](refs/gpt/moa_face_sheet.webp)<br>[전신 세 방향](refs/gpt/moa_body_sheet.webp) |
+| 작화선생 | <img src="refs/qwen21/teacher_face.webp" width="150" alt="작화선생 얼굴"> | <img src="refs/gpt/teacher_body_front.webp" width="100" alt="작화선생 전신, 긴바지"> | <img src="refs/qwen21/teacher_body_shorts.webp" width="100" alt="작화선생 전신, 반바지"> | [얼굴 세 방향](refs/gpt/teacher_face_sheet.webp)<br>[전신 세 방향](refs/gpt/teacher_body_sheet.webp) |
+
+GPT에는 세 방향이 그려진 시트를 그대로 주었고, 로컬에는 그 시트에서 정면만 잘라 주었습니다. 여러 사람 장면에서는 전신을 한 장에 모은 [하루 · 모아](refs/qwen21/haru_moa_group_shorts.webp), [하루 · 모아 · 시아](refs/qwen21/haru_moa_sia_group_shorts.webp) 그림을 주었습니다.
 
 스타일 조건값을 따로 준 비교는 [이미지 생성 비교 갤러리](https://adminmrobo.github.io/fruitfly-lab-gpt-image-gallery/)에 있습니다. 두 자료는 샘플, 프롬프트, ref가 달라 점수를 직접 견줄 수 없습니다.
 
 ## 비교할 때 주의할 점
 - **두 쪽의 프롬프트는 같지 않습니다.** GPT는 그림을 보고, 로컬은 글을 거쳐 그렸습니다. 모델의 실력만 견준 자료가 아닙니다.
-- **캐릭터 ref가 똑같지 않습니다.** GPT는 세 방향 시트 2장, 로컬은 정면 그림 1장입니다. 전신의 하의도 다르므로, 하의 길이와 다리 노출의 차이는 모델만의 차이로 해석하지 않습니다.
+- **캐릭터 ref는 같은 시트지만 하의가 다릅니다.** GPT는 긴바지, 로컬은 반바지입니다. 또 GPT는 얼굴과 전신 시트 2장을, 로컬은 정면 1장을 받았습니다. 하의 길이와 다리 노출의 차이는 모델만의 차이로 해석하지 않습니다.
 - **화면 범위를 다르게 읽었습니다.** GPT 원본의 라벨은 310장 중 117장이 전신인데, 로컬은 샘플을 1,213장 중 1,166장에서 전신으로 읽었습니다. 그래서 전신이 아닌 장면에도 대부분 전신 ref가 들어갔습니다.
 - 로컬 58장의 글에는 치마 아래에 짧은 반바지를 입는다는 문장을 더했습니다.
 - **옷 지시가 다른 장면이 132개입니다.** 옷을 비교할 때는 `pairs.csv`에서 옷 조건이 "같음"인 178장면만 쓰세요.
@@ -54,7 +56,7 @@
 |---|---|
 | `originals/gpt/` | GPT 원본 310장. 파일 이름은 `장면_캐릭터.webp` |
 | `originals/qwen21/` | 로컬 Qwen 원본 1,197장 |
-| `refs/gpt/`, `refs/qwen21/` | 두 모델에 준 캐릭터 ref. GPT용 시트 8장, 로컬용 정면 그림 8장과 여러 명을 모은 그림 2장 |
+| `refs/gpt/`, `refs/qwen21/` | 두 모델에 준 캐릭터 ref. GPT용 시트 8장과 그 전신 시트의 정면을 자른 비교용 그림 4장, 로컬용 정면 그림 8장과 여러 명을 모은 그림 2장 |
 | `pairs.csv` | 장면마다 GPT 그림과 로컬 그림의 짝, 공개 여부, 옷 조건 |
 | `prompts/gpt/`, `prompts/qwen21/` | 실제로 쓴 프롬프트. 로컬은 시드와 설정 포함(비공개 16장의 글도 있음) |
 | `labels/gpt/`, `structure/gpt/` | GPT 원본의 라벨과 구조도(동작, 구도). [img_maker_lab](https://github.com/adminmrobo/img_maker_lab)에서 가져옴 |
