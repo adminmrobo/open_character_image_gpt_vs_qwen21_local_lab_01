@@ -1,0 +1,286 @@
+{
+ "schema_version": "0.2",
+ "id": "o172_sia",
+ "image": "originals/gpt/o172_sia.webp",
+ "image_size": [
+  1024,
+  1536
+ ],
+ "coordinate": "normalized_top_left",
+ "characters": [
+  "sia"
+ ],
+ "ref_age": {
+  "value": 20,
+  "source": "design"
+ },
+ "camera": {
+  "shot": {
+   "value": "knee_up",
+   "ko": "무릎·허벅지 위",
+   "source": "manual"
+  },
+  "height": {
+   "value": "eye_level",
+   "ko": "눈높이",
+   "source": "manual"
+  },
+  "body_direction": {
+   "value": "front",
+   "ko": "정면",
+   "source": "manual"
+  },
+  "gaze": {
+   "value": "viewer",
+   "ko": "보는 사람",
+   "source": "manual"
+  }
+ },
+ "people": [
+  {
+   "character": "sia",
+   "name_ko": "시아",
+   "box": {
+    "value": [
+     0.1156,
+     0.0128,
+     0.9017,
+     0.994
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.5145,
+       0.2346
+      ],
+      "confidence": 0.999,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.5639,
+       0.1881
+      ],
+      "confidence": 0.998,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.4513,
+       0.2062
+      ],
+      "confidence": 0.992,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.6611,
+       0.2026
+      ],
+      "confidence": 0.972,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": [
+       0.3997,
+       0.2376
+      ],
+      "confidence": 0.623,
+      "visible": true
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.7687,
+       0.4165
+      ],
+      "confidence": 0.999,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.3263,
+       0.4038
+      ],
+      "confidence": 0.998,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": [
+       0.7232,
+       0.6471
+      ],
+      "confidence": 0.991,
+      "visible": true
+     },
+     {
+      "name": "right_elbow",
+      "xy": [
+       0.2343,
+       0.6435
+      ],
+      "confidence": 0.99,
+      "visible": true
+     },
+     {
+      "name": "left_wrist",
+      "xy": [
+       0.7798,
+       0.7869
+      ],
+      "confidence": 0.974,
+      "visible": true
+     },
+     {
+      "name": "right_wrist",
+      "xy": [
+       0.211,
+       0.5467
+      ],
+      "confidence": 0.98,
+      "visible": true
+     },
+     {
+      "name": "left_hip",
+      "xy": [
+       0.5319,
+       0.8257
+      ],
+      "confidence": 0.984,
+      "visible": true
+     },
+     {
+      "name": "right_hip",
+      "xy": [
+       0.2394,
+       0.8038
+      ],
+      "confidence": 0.983,
+      "visible": true
+     },
+     {
+      "name": "left_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {
+     "right_elbow": 23,
+     "left_elbow": 157
+    },
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": -2.5,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": -6.4,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.5145,
+     0.2346
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.981,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.786,
+    "source": "computed"
+   }
+  }
+ ],
+ "action": {
+  "value": "커피와 책을 들고 섬",
+  "source": "manual"
+ },
+ "background": {
+  "value": "도시가 보이는 사무실",
+  "source": "manual"
+ },
+ "outfit": {
+  "value": "베이지 재킷, 흰 셔츠, 짙은 갈색 치마",
+  "source": "manual"
+ },
+ "expression": {
+  "value": "활짝 웃음",
+  "intensity_percent": 75,
+  "source": "manual"
+ },
+ "palette": {
+  "value": [
+   {
+    "hex": "#c6b3af",
+    "ratio": 0.258
+   },
+   {
+    "hex": "#403437",
+    "ratio": 0.256
+   },
+   {
+    "hex": "#9a857e",
+    "ratio": 0.213
+   },
+   {
+    "hex": "#f7e1d2",
+    "ratio": 0.151
+   },
+   {
+    "hex": "#cfd5db",
+    "ratio": 0.122
+   }
+  ],
+  "source": "auto"
+ },
+ "brightness": {
+  "value": 0.66,
+  "source": "auto"
+ },
+ "saturation": {
+  "value": 0.192,
+  "source": "auto"
+ },
+ "production": {
+  "tool": "ChatGPT image generation (detailed model name not shown)",
+  "group": "set_3",
+  "edit_after": null
+ },
+ "review_note": null
+}

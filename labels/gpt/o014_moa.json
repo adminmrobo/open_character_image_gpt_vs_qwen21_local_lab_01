@@ -1,0 +1,279 @@
+{
+ "schema_version": "0.2",
+ "id": "o014_moa",
+ "image": "originals/gpt/o014_moa.webp",
+ "image_size": [
+  1024,
+  1536
+ ],
+ "coordinate": "normalized_top_left",
+ "characters": [
+  "moa"
+ ],
+ "ref_age": {
+  "value": 20,
+  "source": "design"
+ },
+ "camera": {
+  "shot": {
+   "value": "knee_up",
+   "ko": "무릎·허벅지 위",
+   "source": "manual"
+  },
+  "height": {
+   "value": "low",
+   "ko": "낮음(올려다봄)",
+   "source": "manual"
+  },
+  "body_direction": {
+   "value": "three_quarter_screen_left",
+   "ko": "화면 왼쪽으로 비스듬히",
+   "source": "manual"
+  },
+  "gaze": {
+   "value": "viewer",
+   "ko": "보는 사람",
+   "source": "manual"
+  }
+ },
+ "people": [
+  {
+   "character": "moa",
+   "name_ko": "모아",
+   "box": {
+    "value": [
+     0.1241,
+     0.0821,
+     0.9992,
+     0.8066
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.6876,
+       0.257
+      ],
+      "confidence": 0.997,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.741,
+       0.24
+      ],
+      "confidence": 0.987,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.6508,
+       0.2253
+      ],
+      "confidence": 0.994,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.7877,
+       0.2724
+      ],
+      "confidence": 0.705,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": [
+       0.5789,
+       0.2347
+      ],
+      "confidence": 0.894,
+      "visible": true
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.7432,
+       0.4415
+      ],
+      "confidence": 0.986,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.5059,
+       0.3465
+      ],
+      "confidence": 0.993,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_elbow",
+      "xy": [
+       0.281,
+       0.3838
+      ],
+      "confidence": 0.964,
+      "visible": true
+     },
+     {
+      "name": "left_wrist",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_wrist",
+      "xy": [
+       0.2329,
+       0.2691
+      ],
+      "confidence": 0.916,
+      "visible": true
+     },
+     {
+      "name": "left_hip",
+      "xy": [
+       0.6019,
+       0.7699
+      ],
+      "confidence": 0.83,
+      "visible": true
+     },
+     {
+      "name": "right_hip",
+      "xy": [
+       0.4528,
+       0.7257
+      ],
+      "confidence": 0.899,
+      "visible": true
+     },
+     {
+      "name": "left_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {
+     "right_elbow": 92
+    },
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": -31.0,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": -24.0,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.6876,
+     0.257
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.724,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.875,
+    "source": "computed"
+   }
+  }
+ ],
+ "action": {
+  "value": "오른손을 앞으로 뻗어 빛의 마법을 부림",
+  "source": "manual"
+ },
+ "background": {
+  "value": "푸른 하늘과 떠 있는 숲, 보라 마법진",
+  "source": "manual"
+ },
+ "outfit": {
+  "value": "흰 망토, 남색 긴 로브, 가죽 허리띠",
+  "source": "manual"
+ },
+ "expression": {
+  "value": "결연함",
+  "intensity_percent": 50,
+  "source": "manual"
+ },
+ "palette": {
+  "value": [
+   {
+    "hex": "#2a3b7b",
+    "ratio": 0.253
+   },
+   {
+    "hex": "#8a719f",
+    "ratio": 0.226
+   },
+   {
+    "hex": "#a2b2d7",
+    "ratio": 0.219
+   },
+   {
+    "hex": "#e3b7d7",
+    "ratio": 0.154
+   },
+   {
+    "hex": "#f0e7f3",
+    "ratio": 0.149
+   }
+  ],
+  "source": "auto"
+ },
+ "brightness": {
+  "value": 0.741,
+  "source": "auto"
+ },
+ "saturation": {
+  "value": 0.359,
+  "source": "auto"
+ },
+ "production": {
+  "tool": "ChatGPT image generation (detailed model name not shown)",
+  "group": "set_1",
+  "edit_after": null
+ },
+ "review_note": null
+}

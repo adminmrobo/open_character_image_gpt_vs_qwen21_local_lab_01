@@ -1,0 +1,289 @@
+{
+ "schema_version": "0.2",
+ "id": "o029_teacher",
+ "image": "originals/gpt/o029_teacher.webp",
+ "image_size": [
+  1024,
+  1536
+ ],
+ "coordinate": "normalized_top_left",
+ "characters": [
+  "teacher"
+ ],
+ "ref_age": {
+  "value": 20,
+  "source": "design"
+ },
+ "camera": {
+  "shot": {
+   "value": "waist_up",
+   "ko": "허리 위",
+   "source": "manual"
+  },
+  "height": {
+   "value": "high",
+   "ko": "높음(내려다봄)",
+   "source": "manual"
+  },
+  "body_direction": {
+   "value": "front",
+   "ko": "정면",
+   "source": "manual"
+  },
+  "gaze": {
+   "value": "viewer",
+   "ko": "보는 사람",
+   "source": "manual"
+  }
+ },
+ "people": [
+  {
+   "character": "teacher",
+   "name_ko": "작화선생",
+   "box": {
+    "value": [
+     0.0709,
+     0.0014,
+     0.9867,
+     0.9916
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.4908,
+       0.2831
+      ],
+      "confidence": 0.999,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.5415,
+       0.2383
+      ],
+      "confidence": 0.996,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.4116,
+       0.2583
+      ],
+      "confidence": 0.99,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.6519,
+       0.2376
+      ],
+      "confidence": 0.888,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": [
+       0.3383,
+       0.2849
+      ],
+      "confidence": 0.592,
+      "visible": true
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.7766,
+       0.3816
+      ],
+      "confidence": 0.996,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.3507,
+       0.4042
+      ],
+      "confidence": 0.989,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": [
+       0.7832,
+       0.5163
+      ],
+      "confidence": 0.981,
+      "visible": true
+     },
+     {
+      "name": "right_elbow",
+      "xy": [
+       0.3408,
+       0.4882
+      ],
+      "confidence": 0.954,
+      "visible": true
+     },
+     {
+      "name": "left_wrist",
+      "xy": [
+       0.7469,
+       0.6372
+      ],
+      "confidence": 0.982,
+      "visible": true
+     },
+     {
+      "name": "right_wrist",
+      "xy": [
+       0.3293,
+       0.5705
+      ],
+      "confidence": 0.963,
+      "visible": true
+     },
+     {
+      "name": "left_hip",
+      "xy": [
+       0.7248,
+       0.7344
+      ],
+      "confidence": 0.936,
+      "visible": true
+     },
+     {
+      "name": "right_hip",
+      "xy": [
+       0.4146,
+       0.7365
+      ],
+      "confidence": 0.918,
+      "visible": true
+     },
+     {
+      "name": "left_knee",
+      "xy": [
+       0.8566,
+       0.7706
+      ],
+      "confidence": 0.462,
+      "visible": true
+     },
+     {
+      "name": "right_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {
+     "right_elbow": 179,
+     "left_elbow": 167
+    },
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": 4.6,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": 0.6,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.4908,
+     0.2831
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.99,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.916,
+    "source": "computed"
+   }
+  }
+ ],
+ "action": {
+  "value": "두 손으로 선물 상자를 내밀며 윙크",
+  "source": "manual"
+ },
+ "background": {
+  "value": "눈 오는 푸른 밤, 트리와 눈사람",
+  "source": "manual"
+ },
+ "outfit": {
+  "value": "파란 벨벳 산타 옷, 눈송이 무늬",
+  "source": "manual"
+ },
+ "expression": {
+  "value": "환한 웃음, 윙크",
+  "intensity_percent": 80,
+  "source": "manual"
+ },
+ "palette": {
+  "value": [
+   {
+    "hex": "#7883b1",
+    "ratio": 0.257
+   },
+   {
+    "hex": "#364475",
+    "ratio": 0.24
+   },
+   {
+    "hex": "#babbdb",
+    "ratio": 0.208
+   },
+   {
+    "hex": "#f8f0f5",
+    "ratio": 0.166
+   },
+   {
+    "hex": "#f1d4d3",
+    "ratio": 0.13
+   }
+  ],
+  "source": "auto"
+ },
+ "brightness": {
+  "value": 0.766,
+  "source": "auto"
+ },
+ "saturation": {
+  "value": 0.337,
+  "source": "auto"
+ },
+ "production": {
+  "tool": "ChatGPT image generation (detailed model name not shown)",
+  "group": "set_1",
+  "edit_after": null
+ },
+ "review_note": null
+}

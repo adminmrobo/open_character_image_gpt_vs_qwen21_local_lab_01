@@ -1,0 +1,283 @@
+{
+ "schema_version": "0.2",
+ "id": "o327_teacher",
+ "image": "originals/gpt/o327_teacher.webp",
+ "image_size": [
+  1024,
+  1536
+ ],
+ "coordinate": "normalized_top_left",
+ "characters": [
+  "teacher"
+ ],
+ "ref_age": {
+  "value": 20,
+  "source": "design"
+ },
+ "camera": {
+  "shot": {
+   "value": "waist_up",
+   "ko": "허리 위",
+   "source": "manual"
+  },
+  "height": {
+   "value": "eye_level",
+   "ko": "눈높이",
+   "source": "manual"
+  },
+  "body_direction": {
+   "value": "three_quarter_screen_right",
+   "ko": "화면 오른쪽으로 비스듬히",
+   "source": "manual"
+  },
+  "gaze": {
+   "value": "viewer",
+   "ko": "보는 사람",
+   "source": "manual"
+  }
+ },
+ "people": [
+  {
+   "character": "teacher",
+   "name_ko": "작화선생",
+   "box": {
+    "value": [
+     0.0354,
+     0.0144,
+     0.9856,
+     0.961
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.6104,
+       0.3333
+      ],
+      "confidence": 0.999,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.7005,
+       0.287
+      ],
+      "confidence": 0.997,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.5532,
+       0.2675
+      ],
+      "confidence": 0.996,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.7992,
+       0.3255
+      ],
+      "confidence": 0.879,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": [
+       0.4528,
+       0.2794
+      ],
+      "confidence": 0.808,
+      "visible": true
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.8167,
+       0.4914
+      ],
+      "confidence": 0.997,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.2261,
+       0.4392
+      ],
+      "confidence": 0.996,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": [
+       0.7552,
+       0.8235
+      ],
+      "confidence": 0.968,
+      "visible": true
+     },
+     {
+      "name": "right_elbow",
+      "xy": [
+       0.222,
+       0.7998
+      ],
+      "confidence": 0.97,
+      "visible": true
+     },
+     {
+      "name": "left_wrist",
+      "xy": [
+       0.6581,
+       0.477
+      ],
+      "confidence": 0.982,
+      "visible": true
+     },
+     {
+      "name": "right_wrist",
+      "xy": [
+       0.6971,
+       0.9071
+      ],
+      "confidence": 0.974,
+      "visible": true
+     },
+     {
+      "name": "left_hip",
+      "xy": [
+       0.5946,
+       0.9219
+      ],
+      "confidence": 0.613,
+      "visible": true
+     },
+     {
+      "name": "right_hip",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {
+     "right_elbow": 108,
+     "left_elbow": 18
+    },
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": -7.6,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": null,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.6104,
+     0.3333
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.947,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.95,
+    "source": "computed"
+   }
+  }
+ ],
+ "action": {
+  "value": "책상에 앉아 볼을 굄",
+  "source": "manual"
+ },
+ "background": {
+  "value": "붉은 의자가 있는 서재",
+  "source": "manual"
+ },
+ "outfit": {
+  "value": "검은 조끼, 흰 셔츠, 검은 끈 리본",
+  "source": "manual"
+ },
+ "expression": {
+  "value": "여유 있는 미소",
+  "intensity_percent": 35,
+  "source": "manual"
+ },
+ "palette": {
+  "value": [
+   {
+    "hex": "#231d21",
+    "ratio": 0.304
+   },
+   {
+    "hex": "#dec9c4",
+    "ratio": 0.209
+   },
+   {
+    "hex": "#b9a19c",
+    "ratio": 0.189
+   },
+   {
+    "hex": "#593d3c",
+    "ratio": 0.185
+   },
+   {
+    "hex": "#f3e8e1",
+    "ratio": 0.113
+   }
+  ],
+  "source": "auto"
+ },
+ "brightness": {
+  "value": 0.545,
+  "source": "auto"
+ },
+ "saturation": {
+  "value": 0.25,
+  "source": "auto"
+ },
+ "production": {
+  "tool": "ChatGPT image generation (detailed model name not shown)",
+  "group": "set_5",
+  "edit_after": null
+ },
+ "review_note": null
+}

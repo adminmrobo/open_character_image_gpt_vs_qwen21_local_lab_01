@@ -1,0 +1,286 @@
+{
+ "schema_version": "0.2",
+ "id": "o191_teacher",
+ "image": "originals/gpt/o191_teacher.webp",
+ "image_size": [
+  1024,
+  1536
+ ],
+ "coordinate": "normalized_top_left",
+ "characters": [
+  "teacher"
+ ],
+ "ref_age": {
+  "value": 20,
+  "source": "design"
+ },
+ "camera": {
+  "shot": {
+   "value": "knee_up",
+   "ko": "무릎·허벅지 위",
+   "source": "manual"
+  },
+  "height": {
+   "value": "eye_level",
+   "ko": "눈높이",
+   "source": "manual"
+  },
+  "body_direction": {
+   "value": "front",
+   "ko": "정면",
+   "source": "manual"
+  },
+  "gaze": {
+   "value": "viewer",
+   "ko": "보는 사람",
+   "source": "manual"
+  }
+ },
+ "people": [
+  {
+   "character": "teacher",
+   "name_ko": "작화선생",
+   "box": {
+    "value": [
+     0.0528,
+     0.0008,
+     0.9647,
+     0.9943
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.3849,
+       0.1948
+      ],
+      "confidence": 0.999,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.4392,
+       0.1687
+      ],
+      "confidence": 0.991,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.3422,
+       0.1528
+      ],
+      "confidence": 0.996,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.4885,
+       0.2035
+      ],
+      "confidence": 0.725,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": [
+       0.2599,
+       0.1725
+      ],
+      "confidence": 0.952,
+      "visible": true
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.5507,
+       0.364
+      ],
+      "confidence": 1.0,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.1441,
+       0.3769
+      ],
+      "confidence": 0.997,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": [
+       0.6663,
+       0.606
+      ],
+      "confidence": 0.997,
+      "visible": true
+     },
+     {
+      "name": "right_elbow",
+      "xy": [
+       0.1477,
+       0.682
+      ],
+      "confidence": 0.973,
+      "visible": true
+     },
+     {
+      "name": "left_wrist",
+      "xy": [
+       0.774,
+       0.4268
+      ],
+      "confidence": 0.987,
+      "visible": true
+     },
+     {
+      "name": "right_wrist",
+      "xy": [
+       0.1217,
+       0.9277
+      ],
+      "confidence": 0.934,
+      "visible": true
+     },
+     {
+      "name": "left_hip",
+      "xy": [
+       0.6659,
+       0.7907
+      ],
+      "confidence": 0.985,
+      "visible": true
+     },
+     {
+      "name": "right_hip",
+      "xy": [
+       0.3578,
+       0.8174
+      ],
+      "confidence": 0.969,
+      "visible": true
+     },
+     {
+      "name": "left_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {
+     "right_elbow": 176,
+     "left_elbow": 39
+    },
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": 2.7,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": 7.4,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.3849,
+     0.1948
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.993,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.912,
+    "source": "computed"
+   }
+  }
+ ],
+ "action": {
+  "value": "브이를 하며 몸을 기울임",
+  "source": "manual"
+ },
+ "background": {
+  "value": "흰 바탕",
+  "source": "manual"
+ },
+ "outfit": {
+  "value": "검은 가죽 재킷, 붉은 체크 치마, 검은 타이츠, 사슬 장식",
+  "source": "manual"
+ },
+ "expression": {
+  "value": "활짝 웃음",
+  "intensity_percent": 75,
+  "source": "manual"
+ },
+ "palette": {
+  "value": [
+   {
+    "hex": "#fdfdfd",
+    "ratio": 0.366
+   },
+   {
+    "hex": "#2b1e25",
+    "ratio": 0.269
+   },
+   {
+    "hex": "#56434f",
+    "ratio": 0.243
+   },
+   {
+    "hex": "#cdbab8",
+    "ratio": 0.079
+   },
+   {
+    "hex": "#fcfdfd",
+    "ratio": 0.043
+   }
+  ],
+  "source": "auto"
+ },
+ "brightness": {
+  "value": 0.614,
+  "source": "auto"
+ },
+ "saturation": {
+  "value": 0.169,
+  "source": "auto"
+ },
+ "production": {
+  "tool": "ChatGPT image generation (detailed model name not shown)",
+  "group": "set_3",
+  "edit_after": "GPT 부분 편집"
+ },
+ "review_note": null
+}

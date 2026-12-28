@@ -1,0 +1,286 @@
+{
+ "schema_version": "0.2",
+ "id": "o334_sia",
+ "image": "originals/gpt/o334_sia.webp",
+ "image_size": [
+  1024,
+  1536
+ ],
+ "coordinate": "normalized_top_left",
+ "characters": [
+  "sia"
+ ],
+ "ref_age": {
+  "value": 20,
+  "source": "design"
+ },
+ "camera": {
+  "shot": {
+   "value": "knee_up",
+   "ko": "무릎·허벅지 위",
+   "source": "manual"
+  },
+  "height": {
+   "value": "eye_level",
+   "ko": "눈높이",
+   "source": "manual"
+  },
+  "body_direction": {
+   "value": "front",
+   "ko": "정면",
+   "source": "manual"
+  },
+  "gaze": {
+   "value": "viewer",
+   "ko": "보는 사람",
+   "source": "manual"
+  }
+ },
+ "people": [
+  {
+   "character": "sia",
+   "name_ko": "시아",
+   "box": {
+    "value": [
+     0.0467,
+     0.0188,
+     0.8714,
+     0.9951
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.5146,
+       0.2112
+      ],
+      "confidence": 0.999,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.5596,
+       0.1766
+      ],
+      "confidence": 0.996,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.4544,
+       0.1864
+      ],
+      "confidence": 0.993,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.6379,
+       0.1913
+      ],
+      "confidence": 0.905,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": [
+       0.394,
+       0.2154
+      ],
+      "confidence": 0.736,
+      "visible": true
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.729,
+       0.351
+      ],
+      "confidence": 0.998,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.3582,
+       0.3825
+      ],
+      "confidence": 0.997,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": [
+       0.7945,
+       0.5647
+      ],
+      "confidence": 0.987,
+      "visible": true
+     },
+     {
+      "name": "right_elbow",
+      "xy": [
+       0.3268,
+       0.5978
+      ],
+      "confidence": 0.993,
+      "visible": true
+     },
+     {
+      "name": "left_wrist",
+      "xy": [
+       0.7725,
+       0.6504
+      ],
+      "confidence": 0.983,
+      "visible": true
+     },
+     {
+      "name": "right_wrist",
+      "xy": [
+       0.4775,
+       0.3975
+      ],
+      "confidence": 0.992,
+      "visible": true
+     },
+     {
+      "name": "left_hip",
+      "xy": [
+       0.6696,
+       0.7765
+      ],
+      "confidence": 0.974,
+      "visible": true
+     },
+     {
+      "name": "right_hip",
+      "xy": [
+       0.4204,
+       0.7854
+      ],
+      "confidence": 0.978,
+      "visible": true
+     },
+     {
+      "name": "left_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {
+     "right_elbow": 21,
+     "left_elbow": 159
+    },
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": 7.3,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": 3.1,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.5146,
+     0.2112
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.976,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.825,
+    "source": "computed"
+   }
+  }
+ ],
+ "action": {
+  "value": "목도리를 잡고 섬",
+  "source": "manual"
+ },
+ "background": {
+  "value": "눈 덮인 나무길",
+  "source": "manual"
+ },
+ "outfit": {
+  "value": "갈색 코트, 파란 목도리, 갈색 짧은 치마, 검은 스타킹",
+  "source": "manual"
+ },
+ "expression": {
+  "value": "환한 웃음",
+  "intensity_percent": 65,
+  "source": "manual"
+ },
+ "palette": {
+  "value": [
+   {
+    "hex": "#746062",
+    "ratio": 0.266
+   },
+   {
+    "hex": "#38333e",
+    "ratio": 0.256
+   },
+   {
+    "hex": "#e2e3ef",
+    "ratio": 0.194
+   },
+   {
+    "hex": "#beb7c2",
+    "ratio": 0.148
+   },
+   {
+    "hex": "#f2f3fb",
+    "ratio": 0.135
+   }
+  ],
+  "source": "auto"
+ },
+ "brightness": {
+  "value": 0.629,
+  "source": "auto"
+ },
+ "saturation": {
+  "value": 0.18,
+  "source": "auto"
+ },
+ "production": {
+  "tool": "ChatGPT image generation (detailed model name not shown)",
+  "group": "set_5",
+  "edit_after": null
+ },
+ "review_note": null
+}

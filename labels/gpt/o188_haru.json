@@ -1,0 +1,282 @@
+{
+ "schema_version": "0.2",
+ "id": "o188_haru",
+ "image": "originals/gpt/o188_haru.webp",
+ "image_size": [
+  1024,
+  1536
+ ],
+ "coordinate": "normalized_top_left",
+ "characters": [
+  "haru"
+ ],
+ "ref_age": {
+  "value": 20,
+  "source": "design"
+ },
+ "camera": {
+  "shot": {
+   "value": "knee_up",
+   "ko": "무릎·허벅지 위",
+   "source": "manual"
+  },
+  "height": {
+   "value": "eye_level",
+   "ko": "눈높이",
+   "source": "manual"
+  },
+  "body_direction": {
+   "value": "three_quarter_screen_right",
+   "ko": "화면 오른쪽으로 비스듬히",
+   "source": "manual"
+  },
+  "gaze": {
+   "value": "viewer",
+   "ko": "보는 사람",
+   "source": "manual"
+  }
+ },
+ "people": [
+  {
+   "character": "haru",
+   "name_ko": "하루",
+   "box": {
+    "value": [
+     0.0092,
+     0.0179,
+     0.9986,
+     0.9946
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.3542,
+       0.2508
+      ],
+      "confidence": 0.999,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.3906,
+       0.2001
+      ],
+      "confidence": 0.993,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.2767,
+       0.2247
+      ],
+      "confidence": 0.994,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.4703,
+       0.1987
+      ],
+      "confidence": 0.836,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": [
+       0.2086,
+       0.2604
+      ],
+      "confidence": 0.869,
+      "visible": true
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.5907,
+       0.3273
+      ],
+      "confidence": 0.997,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.253,
+       0.4444
+      ],
+      "confidence": 0.995,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": [
+       0.8832,
+       0.4784
+      ],
+      "confidence": 0.97,
+      "visible": true
+     },
+     {
+      "name": "right_elbow",
+      "xy": [
+       0.217,
+       0.7014
+      ],
+      "confidence": 0.957,
+      "visible": true
+     },
+     {
+      "name": "left_wrist",
+      "xy": [
+       0.8119,
+       0.3282
+      ],
+      "confidence": 0.919,
+      "visible": true
+     },
+     {
+      "name": "right_wrist",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_hip",
+      "xy": [
+       0.6329,
+       0.7856
+      ],
+      "confidence": 0.934,
+      "visible": true
+     },
+     {
+      "name": "right_hip",
+      "xy": [
+       0.4492,
+       0.8514
+      ],
+      "confidence": 0.922,
+      "visible": true
+     },
+     {
+      "name": "left_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {
+     "left_elbow": 35
+    },
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": 27.5,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": 28.2,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.3542,
+     0.2508
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.977,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.989,
+    "source": "computed"
+   }
+  }
+ ],
+ "action": {
+  "value": "바닥에 앉아 한쪽 무릎에 손을 올림",
+  "source": "manual"
+ },
+ "background": {
+  "value": "흰 바탕",
+  "source": "manual"
+ },
+ "outfit": {
+  "value": "흰 블라우스, 갈색 조끼, 붉은 치마, 검은 스타킹",
+  "source": "manual"
+ },
+ "expression": {
+  "value": "부드러운 미소",
+  "intensity_percent": 40,
+  "source": "manual"
+ },
+ "palette": {
+  "value": [
+   {
+    "hex": "#fdfdfd",
+    "ratio": 0.277
+   },
+   {
+    "hex": "#401e26",
+    "ratio": 0.223
+   },
+   {
+    "hex": "#d6aeb1",
+    "ratio": 0.213
+   },
+   {
+    "hex": "#5c4346",
+    "ratio": 0.171
+   },
+   {
+    "hex": "#a35b66",
+    "ratio": 0.116
+   }
+  ],
+  "source": "auto"
+ },
+ "brightness": {
+  "value": 0.656,
+  "source": "auto"
+ },
+ "saturation": {
+  "value": 0.292,
+  "source": "auto"
+ },
+ "production": {
+  "tool": "ChatGPT image generation (detailed model name not shown)",
+  "group": "set_3",
+  "edit_after": null
+ },
+ "review_note": null
+}

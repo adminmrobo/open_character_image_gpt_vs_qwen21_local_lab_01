@@ -1,0 +1,286 @@
+{
+ "schema_version": "0.2",
+ "id": "o002_sia",
+ "image": "originals/gpt/o002_sia.webp",
+ "image_size": [
+  1024,
+  1536
+ ],
+ "coordinate": "normalized_top_left",
+ "characters": [
+  "sia"
+ ],
+ "ref_age": {
+  "value": 20,
+  "source": "design"
+ },
+ "camera": {
+  "shot": {
+   "value": "full",
+   "ko": "전신",
+   "source": "manual"
+  },
+  "height": {
+   "value": "low",
+   "ko": "낮음(올려다봄)",
+   "source": "manual"
+  },
+  "body_direction": {
+   "value": "three_quarter_screen_left",
+   "ko": "화면 왼쪽으로 비스듬히",
+   "source": "manual"
+  },
+  "gaze": {
+   "value": "screen_left",
+   "ko": "화면 왼쪽",
+   "source": "manual"
+  }
+ },
+ "people": [
+  {
+   "character": "sia",
+   "name_ko": "시아",
+   "box": {
+    "value": [
+     0,
+     0.1161,
+     0.9941,
+     0.9953
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.7383,
+       0.2696
+      ],
+      "confidence": 0.986,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.7738,
+       0.2461
+      ],
+      "confidence": 0.978,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.7122,
+       0.2513
+      ],
+      "confidence": 0.831,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.8473,
+       0.2568
+      ],
+      "confidence": 0.917,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.9062,
+       0.3889
+      ],
+      "confidence": 0.991,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.6872,
+       0.3992
+      ],
+      "confidence": 0.983,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": [
+       0.8629,
+       0.5899
+      ],
+      "confidence": 0.979,
+      "visible": true
+     },
+     {
+      "name": "right_elbow",
+      "xy": [
+       0.5714,
+       0.5446
+      ],
+      "confidence": 0.964,
+      "visible": true
+     },
+     {
+      "name": "left_wrist",
+      "xy": [
+       0.624,
+       0.5751
+      ],
+      "confidence": 0.987,
+      "visible": true
+     },
+     {
+      "name": "right_wrist",
+      "xy": [
+       0.4843,
+       0.4401
+      ],
+      "confidence": 0.972,
+      "visible": true
+     },
+     {
+      "name": "left_hip",
+      "xy": [
+       0.7285,
+       0.7174
+      ],
+      "confidence": 0.988,
+      "visible": true
+     },
+     {
+      "name": "right_hip",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_knee",
+      "xy": [
+       0.2798,
+       0.6581
+      ],
+      "confidence": 0.976,
+      "visible": true
+     },
+     {
+      "name": "right_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ankle",
+      "xy": [
+       0.1795,
+       0.9764
+      ],
+      "confidence": 0.825,
+      "visible": true
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {
+     "right_elbow": 57,
+     "left_elbow": 93
+    },
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": 4.0,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": null,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.7383,
+     0.2696
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.879,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.994,
+    "source": "computed"
+   }
+  }
+ ],
+ "action": {
+  "value": "벤치에 다리를 꼬고 앉아 찻잔을 들고 받침을 받침",
+  "source": "manual"
+ },
+ "background": {
+  "value": "눈 쌓인 밤 언덕, 불 켜진 큰 트리",
+  "source": "manual"
+ },
+ "outfit": {
+  "value": "흰색·금색 장식의 짧은 드레스, 넓은 소매, 흰 부츠, 베레모",
+  "source": "manual"
+ },
+ "expression": {
+  "value": "옆을 보며 웃음",
+  "intensity_percent": 45,
+  "source": "manual"
+ },
+ "palette": {
+  "value": [
+   {
+    "hex": "#dcc8be",
+    "ratio": 0.259
+   },
+   {
+    "hex": "#181f2f",
+    "ratio": 0.256
+   },
+   {
+    "hex": "#a28e8d",
+    "ratio": 0.221
+   },
+   {
+    "hex": "#2e405e",
+    "ratio": 0.134
+   },
+   {
+    "hex": "#615050",
+    "ratio": 0.129
+   }
+  ],
+  "source": "auto"
+ },
+ "brightness": {
+  "value": 0.532,
+  "source": "auto"
+ },
+ "saturation": {
+  "value": 0.337,
+  "source": "auto"
+ },
+ "production": {
+  "tool": "ChatGPT image generation (detailed model name not shown)",
+  "group": "set_1",
+  "edit_after": null
+ },
+ "review_note": null
+}

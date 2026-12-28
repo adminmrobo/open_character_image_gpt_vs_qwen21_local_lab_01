@@ -1,0 +1,290 @@
+{
+ "schema_version": "0.2",
+ "id": "o247_haru",
+ "image": "originals/gpt/o247_haru.webp",
+ "image_size": [
+  1024,
+  1536
+ ],
+ "coordinate": "normalized_top_left",
+ "characters": [
+  "haru"
+ ],
+ "ref_age": {
+  "value": 20,
+  "source": "design"
+ },
+ "camera": {
+  "shot": {
+   "value": "full",
+   "ko": "전신",
+   "source": "manual"
+  },
+  "height": {
+   "value": "low",
+   "ko": "낮음(올려다봄)",
+   "source": "manual"
+  },
+  "body_direction": {
+   "value": "three_quarter_screen_left",
+   "ko": "화면 왼쪽으로 비스듬히",
+   "source": "manual"
+  },
+  "gaze": {
+   "value": "viewer",
+   "ko": "보는 사람",
+   "source": "manual"
+  }
+ },
+ "people": [
+  {
+   "character": "haru",
+   "name_ko": "하루",
+   "box": {
+    "value": [
+     0.1349,
+     0.0231,
+     0.9923,
+     0.9926
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.4746,
+       0.1493
+      ],
+      "confidence": 0.995,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.5025,
+       0.1198
+      ],
+      "confidence": 0.991,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.4403,
+       0.1323
+      ],
+      "confidence": 0.931,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.5655,
+       0.1223
+      ],
+      "confidence": 0.95,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.6895,
+       0.2476
+      ],
+      "confidence": 0.998,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.3837,
+       0.2874
+      ],
+      "confidence": 0.991,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": [
+       0.7539,
+       0.4611
+      ],
+      "confidence": 0.989,
+      "visible": true
+     },
+     {
+      "name": "right_elbow",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_wrist",
+      "xy": [
+       0.8585,
+       0.602
+      ],
+      "confidence": 0.992,
+      "visible": true
+     },
+     {
+      "name": "right_wrist",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_hip",
+      "xy": [
+       0.6889,
+       0.5978
+      ],
+      "confidence": 0.997,
+      "visible": true
+     },
+     {
+      "name": "right_hip",
+      "xy": [
+       0.527,
+       0.635
+      ],
+      "confidence": 0.995,
+      "visible": true
+     },
+     {
+      "name": "left_knee",
+      "xy": [
+       0.4736,
+       0.4551
+      ],
+      "confidence": 0.995,
+      "visible": true
+     },
+     {
+      "name": "right_knee",
+      "xy": [
+       0.4862,
+       0.5732
+      ],
+      "confidence": 0.994,
+      "visible": true
+     },
+     {
+      "name": "left_ankle",
+      "xy": [
+       0.2692,
+       0.8095
+      ],
+      "confidence": 0.976,
+      "visible": true
+     },
+     {
+      "name": "right_ankle",
+      "xy": [
+       0.5285,
+       0.8929
+      ],
+      "confidence": 0.967,
+      "visible": true
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {
+     "left_elbow": 165,
+     "right_knee": 19,
+     "left_knee": 66
+    },
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": 11.0,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": 19.0,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.4746,
+     0.1493
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.97,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.857,
+    "source": "computed"
+   }
+  }
+ ],
+ "action": {
+  "value": "돌계단에 다리를 꼬고 앉아 턱을 굄, 곁에 흰 고양이",
+  "source": "manual"
+ },
+ "background": {
+  "value": "달밤의 붉은 문과 벚꽃",
+  "source": "manual"
+ },
+ "outfit": {
+  "value": "흰색과 붉은색 동양풍 드레스, 흰 구두",
+  "source": "manual"
+ },
+ "expression": {
+  "value": "나른한 여유",
+  "intensity_percent": 35,
+  "source": "manual"
+ },
+ "palette": {
+  "value": [
+   {
+    "hex": "#27133e",
+    "ratio": 0.265
+   },
+   {
+    "hex": "#b76b97",
+    "ratio": 0.23
+   },
+   {
+    "hex": "#8b2443",
+    "ratio": 0.222
+   },
+   {
+    "hex": "#dfa6c5",
+    "ratio": 0.155
+   },
+   {
+    "hex": "#f3d0e0",
+    "ratio": 0.129
+   }
+  ],
+  "source": "auto"
+ },
+ "brightness": {
+  "value": 0.628,
+  "source": "auto"
+ },
+ "saturation": {
+  "value": 0.574,
+  "source": "auto"
+ },
+ "production": {
+  "tool": "ChatGPT image generation (detailed model name not shown)",
+  "group": "set_4",
+  "edit_after": null
+ },
+ "review_note": "포갠 팔을 잘못 잡아 비움"
+}

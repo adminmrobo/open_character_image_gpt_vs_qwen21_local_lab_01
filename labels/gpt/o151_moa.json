@@ -1,0 +1,262 @@
+{
+ "schema_version": "0.2",
+ "id": "o151_moa",
+ "image": "originals/gpt/o151_moa.webp",
+ "image_size": [
+  1024,
+  1536
+ ],
+ "coordinate": "normalized_top_left",
+ "characters": [
+  "moa"
+ ],
+ "ref_age": {
+  "value": 20,
+  "source": "design"
+ },
+ "camera": {
+  "shot": {
+   "value": "waist_up",
+   "ko": "허리 위",
+   "source": "manual"
+  },
+  "height": {
+   "value": "eye_level",
+   "ko": "눈높이",
+   "source": "manual"
+  },
+  "body_direction": {
+   "value": "side_screen_left",
+   "ko": "옆모습, 화면 왼쪽",
+   "source": "manual"
+  },
+  "gaze": {
+   "value": "closed",
+   "ko": "눈 감음",
+   "source": "manual"
+  }
+ },
+ "people": [
+  {
+   "character": "moa",
+   "name_ko": "모아",
+   "box": {
+    "value": [
+     0.011,
+     0.0745,
+     0.9572,
+     0.9945
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.256,
+       0.3577
+      ],
+      "confidence": 0.977,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.3145,
+       0.3048
+      ],
+      "confidence": 0.994,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.2403,
+       0.3163
+      ],
+      "confidence": 0.663,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.5322,
+       0.2954
+      ],
+      "confidence": 0.994,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.6715,
+       0.5901
+      ],
+      "confidence": 0.961,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.4852,
+       0.5559
+      ],
+      "confidence": 0.918,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_elbow",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_wrist",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_wrist",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_hip",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_hip",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {},
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": -15.4,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": null,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.256,
+     0.3577
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.92,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.946,
+    "source": "computed"
+   }
+  }
+ ],
+ "action": {
+  "value": "난간 앞에서 옆모습",
+  "source": "manual"
+ },
+ "background": {
+  "value": "노을과 별이 뜬 도시",
+  "source": "manual"
+ },
+ "outfit": {
+  "value": "무지갯빛 후드 겉옷, 검은 터틀넥",
+  "source": "manual"
+ },
+ "expression": {
+  "value": "눈 감은 미소",
+  "intensity_percent": 45,
+  "source": "manual"
+ },
+ "palette": {
+  "value": [
+   {
+    "hex": "#9b858d",
+    "ratio": 0.288
+   },
+   {
+    "hex": "#4b4e64",
+    "ratio": 0.215
+   },
+   {
+    "hex": "#c4b7c4",
+    "ratio": 0.194
+   },
+   {
+    "hex": "#b5a2b2",
+    "ratio": 0.187
+   },
+   {
+    "hex": "#e9d8d6",
+    "ratio": 0.116
+   }
+  ],
+  "source": "auto"
+ },
+ "brightness": {
+  "value": 0.687,
+  "source": "auto"
+ },
+ "saturation": {
+  "value": 0.249,
+  "source": "auto"
+ },
+ "production": {
+  "tool": "ChatGPT image generation (detailed model name not shown)",
+  "group": "set_2",
+  "edit_after": "리본 좌우 뒤집음"
+ },
+ "review_note": null
+}

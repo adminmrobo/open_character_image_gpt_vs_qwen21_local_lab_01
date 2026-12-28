@@ -1,0 +1,676 @@
+{
+ "schema_version": "0.2",
+ "id": "o158_haru_moa_sia",
+ "image": "originals/gpt/o158_haru_moa_sia.webp",
+ "image_size": [
+  1024,
+  1536
+ ],
+ "coordinate": "normalized_top_left",
+ "characters": [
+  "haru",
+  "moa",
+  "sia"
+ ],
+ "ref_age": {
+  "value": 20,
+  "source": "design"
+ },
+ "camera": {
+  "shot": {
+   "value": "full",
+   "ko": "전신",
+   "source": "manual"
+  },
+  "height": {
+   "value": "eye_level",
+   "ko": "눈높이",
+   "source": "manual"
+  },
+  "body_direction": {
+   "value": "front",
+   "ko": "정면",
+   "source": "manual"
+  },
+  "gaze": {
+   "value": "viewer",
+   "ko": "보는 사람",
+   "source": "manual"
+  }
+ },
+ "people": [
+  {
+   "character": "haru",
+   "name_ko": "하루",
+   "box": {
+    "value": [
+     0.0004,
+     0.1215,
+     0.396,
+     0.996
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.2743,
+       0.2815
+      ],
+      "confidence": 0.991,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.3056,
+       0.2629
+      ],
+      "confidence": 0.942,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.2464,
+       0.2565
+      ],
+      "confidence": 0.989,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.3363,
+       0.2697
+      ],
+      "confidence": 0.45,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": [
+       0.191,
+       0.2551
+      ],
+      "confidence": 0.932,
+      "visible": true
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.3212,
+       0.3875
+      ],
+      "confidence": 0.921,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.1359,
+       0.3707
+      ],
+      "confidence": 0.996,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": [
+       0.3516,
+       0.5254
+      ],
+      "confidence": 0.471,
+      "visible": true
+     },
+     {
+      "name": "right_elbow",
+      "xy": [
+       0.085,
+       0.5041
+      ],
+      "confidence": 0.984,
+      "visible": true
+     },
+     {
+      "name": "left_wrist",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_wrist",
+      "xy": [
+       0.2009,
+       0.5686
+      ],
+      "confidence": 0.952,
+      "visible": true
+     },
+     {
+      "name": "left_hip",
+      "xy": [
+       0.3131,
+       0.6559
+      ],
+      "confidence": 0.946,
+      "visible": true
+     },
+     {
+      "name": "right_hip",
+      "xy": [
+       0.1976,
+       0.6543
+      ],
+      "confidence": 0.987,
+      "visible": true
+     },
+     {
+      "name": "left_knee",
+      "xy": [
+       0.2816,
+       0.886
+      ],
+      "confidence": 0.671,
+      "visible": true
+     },
+     {
+      "name": "right_knee",
+      "xy": [
+       0.2264,
+       0.8886
+      ],
+      "confidence": 0.894,
+      "visible": true
+     },
+     {
+      "name": "left_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {
+     "right_elbow": 116
+    },
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": -7.7,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": -1.2,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.2743,
+     0.2815
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.875,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.396,
+    "source": "computed"
+   }
+  },
+  {
+   "character": "moa",
+   "name_ko": "모아",
+   "box": {
+    "value": [
+     0.2998,
+     0.1931,
+     0.7107,
+     0.9965
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.4939,
+       0.3352
+      ],
+      "confidence": 0.986,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.5204,
+       0.3135
+      ],
+      "confidence": 0.975,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.4644,
+       0.3183
+      ],
+      "confidence": 0.95,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.5755,
+       0.3154
+      ],
+      "confidence": 0.874,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": [
+       0.4362,
+       0.3267
+      ],
+      "confidence": 0.613,
+      "visible": true
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.6247,
+       0.4153
+      ],
+      "confidence": 0.957,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.4352,
+       0.4225
+      ],
+      "confidence": 0.99,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": [
+       0.6414,
+       0.5573
+      ],
+      "confidence": 0.679,
+      "visible": true
+     },
+     {
+      "name": "right_elbow",
+      "xy": [
+       0.4012,
+       0.5464
+      ],
+      "confidence": 0.964,
+      "visible": true
+     },
+     {
+      "name": "left_wrist",
+      "xy": [
+       0.6158,
+       0.5485
+      ],
+      "confidence": 0.479,
+      "visible": true
+     },
+     {
+      "name": "right_wrist",
+      "xy": [
+       0.4114,
+       0.4505
+      ],
+      "confidence": 0.892,
+      "visible": true
+     },
+     {
+      "name": "left_hip",
+      "xy": [
+       0.5668,
+       0.6555
+      ],
+      "confidence": 0.95,
+      "visible": true
+     },
+     {
+      "name": "right_hip",
+      "xy": [
+       0.4486,
+       0.6576
+      ],
+      "confidence": 0.98,
+      "visible": true
+     },
+     {
+      "name": "left_knee",
+      "xy": [
+       0.5262,
+       0.894
+      ],
+      "confidence": 0.703,
+      "visible": true
+     },
+     {
+      "name": "right_knee",
+      "xy": [
+       0.4525,
+       0.8945
+      ],
+      "confidence": 0.857,
+      "visible": true
+     },
+     {
+      "name": "left_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {
+     "right_elbow": 6,
+     "left_elbow": 58
+    },
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": 3.3,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": 1.5,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.4939,
+     0.3352
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.803,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.411,
+    "source": "computed"
+   }
+  },
+  {
+   "character": "sia",
+   "name_ko": "시아",
+   "box": {
+    "value": [
+     0.6325,
+     0.1674,
+     0.9957,
+     0.9954
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.7396,
+       0.313
+      ],
+      "confidence": 0.991,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.7679,
+       0.2871
+      ],
+      "confidence": 0.992,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.7078,
+       0.2958
+      ],
+      "confidence": 0.943,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.831,
+       0.2863
+      ],
+      "confidence": 0.963,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": [
+       0.6855,
+       0.3058
+      ],
+      "confidence": 0.429,
+      "visible": true
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.8714,
+       0.3951
+      ],
+      "confidence": 0.995,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.7083,
+       0.4136
+      ],
+      "confidence": 0.932,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": [
+       0.8957,
+       0.5309
+      ],
+      "confidence": 0.965,
+      "visible": true
+     },
+     {
+      "name": "right_elbow",
+      "xy": [
+       0.6533,
+       0.5418
+      ],
+      "confidence": 0.448,
+      "visible": true
+     },
+     {
+      "name": "left_wrist",
+      "xy": [
+       0.8233,
+       0.5734
+      ],
+      "confidence": 0.909,
+      "visible": true
+     },
+     {
+      "name": "right_wrist",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_hip",
+      "xy": [
+       0.8096,
+       0.6647
+      ],
+      "confidence": 0.978,
+      "visible": true
+     },
+     {
+      "name": "right_hip",
+      "xy": [
+       0.7113,
+       0.6679
+      ],
+      "confidence": 0.933,
+      "visible": true
+     },
+     {
+      "name": "left_knee",
+      "xy": [
+       0.7794,
+       0.9004
+      ],
+      "confidence": 0.856,
+      "visible": true
+     },
+     {
+      "name": "right_knee",
+      "xy": [
+       0.7071,
+       0.8972
+      ],
+      "confidence": 0.657,
+      "visible": true
+     },
+     {
+      "name": "left_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {
+     "left_elbow": 125
+    },
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": 9.7,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": 2.8,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.7396,
+     0.313
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.828,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.363,
+    "source": "computed"
+   }
+  }
+ ],
+ "action": {
+  "value": "세 사람이 나란히 서서 선물을 들고 손을 흔듦",
+  "source": "manual"
+ },
+ "background": {
+  "value": "큰 트리와 선물이 있는 거실",
+  "source": "manual"
+ },
+ "outfit": {
+  "value": "맞춤 붉은 산타 원피스와 산타 모자",
+  "source": "manual"
+ },
+ "expression": {
+  "value": "환한 미소",
+  "intensity_percent": 65,
+  "source": "manual"
+ },
+ "palette": {
+  "value": [
+   {
+    "hex": "#50271e",
+    "ratio": 0.252
+   },
+   {
+    "hex": "#93291f",
+    "ratio": 0.238
+   },
+   {
+    "hex": "#ab6e58",
+    "ratio": 0.222
+   },
+   {
+    "hex": "#d6987d",
+    "ratio": 0.167
+   },
+   {
+    "hex": "#f4c6aa",
+    "ratio": 0.121
+   }
+  ],
+  "source": "auto"
+ },
+ "brightness": {
+  "value": 0.625,
+  "source": "auto"
+ },
+ "saturation": {
+  "value": 0.593,
+  "source": "auto"
+ },
+ "production": {
+  "tool": "ChatGPT image generation (detailed model name not shown)",
+  "group": "set_2",
+  "edit_after": "GPT 새로 만듦"
+ },
+ "review_note": null
+}

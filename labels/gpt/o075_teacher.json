@@ -1,0 +1,286 @@
+{
+ "schema_version": "0.2",
+ "id": "o075_teacher",
+ "image": "originals/gpt/o075_teacher.webp",
+ "image_size": [
+  1024,
+  1536
+ ],
+ "coordinate": "normalized_top_left",
+ "characters": [
+  "teacher"
+ ],
+ "ref_age": {
+  "value": 20,
+  "source": "design"
+ },
+ "camera": {
+  "shot": {
+   "value": "waist_up",
+   "ko": "허리 위",
+   "source": "manual"
+  },
+  "height": {
+   "value": "low",
+   "ko": "낮음(올려다봄)",
+   "source": "manual"
+  },
+  "body_direction": {
+   "value": "front",
+   "ko": "정면",
+   "source": "manual"
+  },
+  "gaze": {
+   "value": "viewer",
+   "ko": "보는 사람",
+   "source": "manual"
+  }
+ },
+ "people": [
+  {
+   "character": "teacher",
+   "name_ko": "작화선생",
+   "box": {
+    "value": [
+     0.039,
+     0.0148,
+     0.9673,
+     0.9949
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.487,
+       0.3012
+      ],
+      "confidence": 0.999,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.5631,
+       0.2702
+      ],
+      "confidence": 0.998,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.4369,
+       0.2563
+      ],
+      "confidence": 0.993,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.6523,
+       0.3068
+      ],
+      "confidence": 0.937,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": [
+       0.359,
+       0.2762
+      ],
+      "confidence": 0.697,
+      "visible": true
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.7014,
+       0.4707
+      ],
+      "confidence": 0.997,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.2839,
+       0.4691
+      ],
+      "confidence": 0.996,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": [
+       0.7322,
+       0.7741
+      ],
+      "confidence": 0.98,
+      "visible": true
+     },
+     {
+      "name": "right_elbow",
+      "xy": [
+       0.1887,
+       0.763
+      ],
+      "confidence": 0.984,
+      "visible": true
+     },
+     {
+      "name": "left_wrist",
+      "xy": [
+       0.6428,
+       0.5993
+      ],
+      "confidence": 0.988,
+      "visible": true
+     },
+     {
+      "name": "right_wrist",
+      "xy": [
+       0.2874,
+       0.5467
+      ],
+      "confidence": 0.992,
+      "visible": true
+     },
+     {
+      "name": "left_hip",
+      "xy": [
+       0.658,
+       0.9258
+      ],
+      "confidence": 0.741,
+      "visible": true
+     },
+     {
+      "name": "right_hip",
+      "xy": [
+       0.3749,
+       0.9378
+      ],
+      "confidence": 0.753,
+      "visible": true
+     },
+     {
+      "name": "left_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {
+     "right_elbow": 5,
+     "left_elbow": 15
+    },
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": -0.3,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": 3.6,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.487,
+     0.3012
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.98,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.928,
+    "source": "computed"
+   }
+  }
+ ],
+ "action": {
+  "value": "두 손바닥을 앞으로 펼쳐 보임",
+  "source": "manual"
+ },
+ "background": {
+  "value": "초록빛 보케",
+  "source": "manual"
+ },
+ "outfit": {
+  "value": "붉은 산타 케이프와 원피스, 산타 모자",
+  "source": "manual"
+ },
+ "expression": {
+  "value": "환한 웃음",
+  "intensity_percent": 75,
+  "source": "manual"
+ },
+ "palette": {
+  "value": [
+   {
+    "hex": "#632d35",
+    "ratio": 0.278
+   },
+   {
+    "hex": "#c9b7a5",
+    "ratio": 0.253
+   },
+   {
+    "hex": "#f4ebd7",
+    "ratio": 0.241
+   },
+   {
+    "hex": "#535c6a",
+    "ratio": 0.12
+   },
+   {
+    "hex": "#94706a",
+    "ratio": 0.108
+   }
+  ],
+  "source": "auto"
+ },
+ "brightness": {
+  "value": 0.667,
+  "source": "auto"
+ },
+ "saturation": {
+  "value": 0.284,
+  "source": "auto"
+ },
+ "production": {
+  "tool": "ChatGPT image generation (detailed model name not shown)",
+  "group": "set_1",
+  "edit_after": null
+ },
+ "review_note": null
+}

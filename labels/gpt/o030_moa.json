@@ -1,0 +1,265 @@
+{
+ "schema_version": "0.2",
+ "id": "o030_moa",
+ "image": "originals/gpt/o030_moa.webp",
+ "image_size": [
+  1024,
+  1536
+ ],
+ "coordinate": "normalized_top_left",
+ "characters": [
+  "moa"
+ ],
+ "ref_age": {
+  "value": 20,
+  "source": "design"
+ },
+ "camera": {
+  "shot": {
+   "value": "waist_up",
+   "ko": "허리 위",
+   "source": "manual"
+  },
+  "height": {
+   "value": "high",
+   "ko": "높음(내려다봄)",
+   "source": "manual"
+  },
+  "body_direction": {
+   "value": "front",
+   "ko": "정면",
+   "source": "manual"
+  },
+  "gaze": {
+   "value": "viewer",
+   "ko": "보는 사람",
+   "source": "manual"
+  }
+ },
+ "people": [
+  {
+   "character": "moa",
+   "name_ko": "모아",
+   "box": {
+    "value": [
+     0.0031,
+     0,
+     0.9976,
+     0.9936
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.5423,
+       0.37
+      ],
+      "confidence": 0.996,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.6297,
+       0.2779
+      ],
+      "confidence": 0.995,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.4078,
+       0.3103
+      ],
+      "confidence": 0.993,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.7818,
+       0.2566
+      ],
+      "confidence": 0.92,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": [
+       0.2818,
+       0.3295
+      ],
+      "confidence": 0.851,
+      "visible": true
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.9297,
+       0.5203
+      ],
+      "confidence": 0.966,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.2408,
+       0.5251
+      ],
+      "confidence": 0.967,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_elbow",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_wrist",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_wrist",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_hip",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_hip",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {},
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": 0.6,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": null,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.5423,
+     0.37
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.994,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.995,
+    "source": "computed"
+   }
+  }
+ ],
+ "action": {
+  "value": "두 팔을 뻗은 자기 촬영 구도",
+  "source": "manual"
+ },
+ "background": {
+  "value": "햇빛 드는 방",
+  "source": "manual"
+ },
+ "outfit": {
+  "value": "크림색 카디건, 흰 레이스 블라우스와 검은 리본, 검은 치마",
+  "source": "manual"
+ },
+ "expression": {
+  "value": "다정한 미소",
+  "intensity_percent": 50,
+  "source": "manual"
+ },
+ "palette": {
+  "value": [
+   {
+    "hex": "#bd8e79",
+    "ratio": 0.334
+   },
+   {
+    "hex": "#dcaf9a",
+    "ratio": 0.192
+   },
+   {
+    "hex": "#f1cbb9",
+    "ratio": 0.191
+   },
+   {
+    "hex": "#735246",
+    "ratio": 0.176
+   },
+   {
+    "hex": "#faeddf",
+    "ratio": 0.107
+   }
+  ],
+  "source": "auto"
+ },
+ "brightness": {
+  "value": 0.759,
+  "source": "auto"
+ },
+ "saturation": {
+  "value": 0.308,
+  "source": "auto"
+ },
+ "production": {
+  "tool": "ChatGPT image generation (detailed model name not shown)",
+  "group": "set_1",
+  "edit_after": null
+ },
+ "review_note": null
+}

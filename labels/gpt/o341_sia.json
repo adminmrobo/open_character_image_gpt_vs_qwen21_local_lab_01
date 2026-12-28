@@ -1,0 +1,286 @@
+{
+ "schema_version": "0.2",
+ "id": "o341_sia",
+ "image": "originals/gpt/o341_sia.webp",
+ "image_size": [
+  1024,
+  1536
+ ],
+ "coordinate": "normalized_top_left",
+ "characters": [
+  "sia"
+ ],
+ "ref_age": {
+  "value": 20,
+  "source": "design"
+ },
+ "camera": {
+  "shot": {
+   "value": "waist_up",
+   "ko": "허리 위",
+   "source": "manual"
+  },
+  "height": {
+   "value": "eye_level",
+   "ko": "눈높이",
+   "source": "manual"
+  },
+  "body_direction": {
+   "value": "three_quarter_screen_left",
+   "ko": "화면 왼쪽으로 비스듬히",
+   "source": "manual"
+  },
+  "gaze": {
+   "value": "viewer",
+   "ko": "보는 사람",
+   "source": "manual"
+  }
+ },
+ "people": [
+  {
+   "character": "sia",
+   "name_ko": "시아",
+   "box": {
+    "value": [
+     0.1553,
+     0.0885,
+     0.999,
+     0.949
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.4241,
+       0.357
+      ],
+      "confidence": 0.999,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.4865,
+       0.3027
+      ],
+      "confidence": 0.999,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.3581,
+       0.3201
+      ],
+      "confidence": 0.992,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.6103,
+       0.3107
+      ],
+      "confidence": 0.96,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": [
+       0.2983,
+       0.35
+      ],
+      "confidence": 0.478,
+      "visible": true
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.7702,
+       0.4993
+      ],
+      "confidence": 0.996,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.334,
+       0.4879
+      ],
+      "confidence": 0.995,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": [
+       0.5651,
+       0.8157
+      ],
+      "confidence": 0.972,
+      "visible": true
+     },
+     {
+      "name": "right_elbow",
+      "xy": [
+       0.2431,
+       0.7652
+      ],
+      "confidence": 0.98,
+      "visible": true
+     },
+     {
+      "name": "left_wrist",
+      "xy": [
+       0.2553,
+       0.8001
+      ],
+      "confidence": 0.96,
+      "visible": true
+     },
+     {
+      "name": "right_wrist",
+      "xy": [
+       0.4058,
+       0.482
+      ],
+      "confidence": 0.98,
+      "visible": true
+     },
+     {
+      "name": "left_hip",
+      "xy": [
+       0.8275,
+       0.9105
+      ],
+      "confidence": 0.825,
+      "visible": true
+     },
+     {
+      "name": "right_hip",
+      "xy": [
+       0.497,
+       0.8879
+      ],
+      "confidence": 0.865,
+      "visible": true
+     },
+     {
+      "name": "left_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {
+     "right_elbow": 9,
+     "left_elbow": 109
+    },
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": -2.2,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": -5.9,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.4241,
+     0.357
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.86,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.844,
+    "source": "computed"
+   }
+  }
+ ],
+ "action": {
+  "value": "탁자에서 볼을 굄, 초록 음료",
+  "source": "manual"
+ },
+ "background": {
+  "value": "햇빛 드는 카페",
+  "source": "manual"
+ },
+ "outfit": {
+  "value": "연보라 후드티, 초록 치마",
+  "source": "manual"
+ },
+ "expression": {
+  "value": "편안한 미소",
+  "intensity_percent": 40,
+  "source": "manual"
+ },
+ "palette": {
+  "value": [
+   {
+    "hex": "#403434",
+    "ratio": 0.256
+   },
+   {
+    "hex": "#7b6152",
+    "ratio": 0.233
+   },
+   {
+    "hex": "#bda7a0",
+    "ratio": 0.223
+   },
+   {
+    "hex": "#e6cfbe",
+    "ratio": 0.173
+   },
+   {
+    "hex": "#f6ecda",
+    "ratio": 0.116
+   }
+  ],
+  "source": "auto"
+ },
+ "brightness": {
+  "value": 0.613,
+  "source": "auto"
+ },
+ "saturation": {
+  "value": 0.246,
+  "source": "auto"
+ },
+ "production": {
+  "tool": "ChatGPT image generation (detailed model name not shown)",
+  "group": "set_5",
+  "edit_after": null
+ },
+ "review_note": null
+}

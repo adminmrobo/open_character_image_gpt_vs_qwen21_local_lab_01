@@ -1,0 +1,286 @@
+{
+ "schema_version": "0.2",
+ "id": "o038_haru",
+ "image": "originals/gpt/o038_haru.webp",
+ "image_size": [
+  1024,
+  1536
+ ],
+ "coordinate": "normalized_top_left",
+ "characters": [
+  "haru"
+ ],
+ "ref_age": {
+  "value": 20,
+  "source": "design"
+ },
+ "camera": {
+  "shot": {
+   "value": "knee_up",
+   "ko": "무릎·허벅지 위",
+   "source": "manual"
+  },
+  "height": {
+   "value": "eye_level",
+   "ko": "눈높이",
+   "source": "manual"
+  },
+  "body_direction": {
+   "value": "three_quarter_screen_left",
+   "ko": "화면 왼쪽으로 비스듬히",
+   "source": "manual"
+  },
+  "gaze": {
+   "value": "viewer",
+   "ko": "보는 사람",
+   "source": "manual"
+  }
+ },
+ "people": [
+  {
+   "character": "haru",
+   "name_ko": "하루",
+   "box": {
+    "value": [
+     0.0158,
+     0.045,
+     0.9988,
+     0.9913
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.5054,
+       0.249
+      ],
+      "confidence": 0.999,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.5557,
+       0.2109
+      ],
+      "confidence": 0.997,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.4397,
+       0.2276
+      ],
+      "confidence": 0.995,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.6525,
+       0.2409
+      ],
+      "confidence": 0.881,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": [
+       0.3776,
+       0.2725
+      ],
+      "confidence": 0.712,
+      "visible": true
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.752,
+       0.4971
+      ],
+      "confidence": 0.996,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.3378,
+       0.4347
+      ],
+      "confidence": 0.995,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": [
+       0.708,
+       0.7554
+      ],
+      "confidence": 0.969,
+      "visible": true
+     },
+     {
+      "name": "right_elbow",
+      "xy": [
+       0.0995,
+       0.7224
+      ],
+      "confidence": 0.984,
+      "visible": true
+     },
+     {
+      "name": "left_wrist",
+      "xy": [
+       0.8611,
+       0.8596
+      ],
+      "confidence": 0.974,
+      "visible": true
+     },
+     {
+      "name": "right_wrist",
+      "xy": [
+       0.2872,
+       0.6059
+      ],
+      "confidence": 0.991,
+      "visible": true
+     },
+     {
+      "name": "left_hip",
+      "xy": [
+       0.6158,
+       0.9774
+      ],
+      "confidence": 0.721,
+      "visible": true
+     },
+     {
+      "name": "right_hip",
+      "xy": [
+       0.318,
+       0.9411
+      ],
+      "confidence": 0.75,
+      "visible": true
+     },
+     {
+      "name": "left_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {
+     "right_elbow": 18,
+     "left_elbow": 129
+    },
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": -12.7,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": -10.4,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.5054,
+     0.249
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.946,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.983,
+    "source": "computed"
+   }
+  }
+ ],
+ "action": {
+  "value": "주전자로 커피를 내림",
+  "source": "manual"
+ },
+ "background": {
+  "value": "식물과 선반이 있는 주방",
+  "source": "manual"
+ },
+ "outfit": {
+  "value": "헐렁한 흰 티셔츠, 금 목걸이와 고리 귀걸이",
+  "source": "manual"
+ },
+ "expression": {
+  "value": "시큰둥함",
+  "intensity_percent": 25,
+  "source": "manual"
+ },
+ "palette": {
+  "value": [
+   {
+    "hex": "#58414a",
+    "ratio": 0.247
+   },
+   {
+    "hex": "#a5777c",
+    "ratio": 0.233
+   },
+   {
+    "hex": "#e7cbcc",
+    "ratio": 0.22
+   },
+   {
+    "hex": "#d4afb0",
+    "ratio": 0.2
+   },
+   {
+    "hex": "#f2e2d5",
+    "ratio": 0.1
+   }
+  ],
+  "source": "auto"
+ },
+ "brightness": {
+  "value": 0.698,
+  "source": "auto"
+ },
+ "saturation": {
+  "value": 0.232,
+  "source": "auto"
+ },
+ "production": {
+  "tool": "ChatGPT image generation (detailed model name not shown)",
+  "group": "set_1",
+  "edit_after": null
+ },
+ "review_note": null
+}

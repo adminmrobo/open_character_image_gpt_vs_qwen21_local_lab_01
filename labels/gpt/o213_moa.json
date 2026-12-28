@@ -1,0 +1,286 @@
+{
+ "schema_version": "0.2",
+ "id": "o213_moa",
+ "image": "originals/gpt/o213_moa.webp",
+ "image_size": [
+  1024,
+  1536
+ ],
+ "coordinate": "normalized_top_left",
+ "characters": [
+  "moa"
+ ],
+ "ref_age": {
+  "value": 20,
+  "source": "design"
+ },
+ "camera": {
+  "shot": {
+   "value": "knee_up",
+   "ko": "무릎·허벅지 위",
+   "source": "manual"
+  },
+  "height": {
+   "value": "low",
+   "ko": "낮음(올려다봄)",
+   "source": "manual"
+  },
+  "body_direction": {
+   "value": "front",
+   "ko": "정면",
+   "source": "manual"
+  },
+  "gaze": {
+   "value": "viewer",
+   "ko": "보는 사람",
+   "source": "manual"
+  }
+ },
+ "people": [
+  {
+   "character": "moa",
+   "name_ko": "모아",
+   "box": {
+    "value": [
+     0.009,
+     0.0061,
+     0.9958,
+     0.9931
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.5339,
+       0.1623
+      ],
+      "confidence": 0.994,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.5807,
+       0.1389
+      ],
+      "confidence": 0.955,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.4932,
+       0.1307
+      ],
+      "confidence": 0.972,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.6295,
+       0.1686
+      ],
+      "confidence": 0.692,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": [
+       0.4255,
+       0.1518
+      ],
+      "confidence": 0.85,
+      "visible": true
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.6957,
+       0.3372
+      ],
+      "confidence": 0.998,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.3396,
+       0.3313
+      ],
+      "confidence": 0.998,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": [
+       0.7522,
+       0.5547
+      ],
+      "confidence": 0.989,
+      "visible": true
+     },
+     {
+      "name": "right_elbow",
+      "xy": [
+       0.2704,
+       0.5847
+      ],
+      "confidence": 0.994,
+      "visible": true
+     },
+     {
+      "name": "left_wrist",
+      "xy": [
+       0.8447,
+       0.6105
+      ],
+      "confidence": 0.98,
+      "visible": true
+     },
+     {
+      "name": "right_wrist",
+      "xy": [
+       0.1374,
+       0.8102
+      ],
+      "confidence": 0.988,
+      "visible": true
+     },
+     {
+      "name": "left_hip",
+      "xy": [
+       0.6249,
+       0.6988
+      ],
+      "confidence": 0.986,
+      "visible": true
+     },
+     {
+      "name": "right_hip",
+      "xy": [
+       0.3861,
+       0.6983
+      ],
+      "confidence": 0.988,
+      "visible": true
+     },
+     {
+      "name": "left_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {
+     "right_elbow": 169,
+     "left_elbow": 142
+    },
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": -1.4,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": -0.2,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.5339,
+     0.1623
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.987,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.987,
+    "source": "computed"
+   }
+  }
+ ],
+ "action": {
+  "value": "가방을 메고 걸음",
+  "source": "manual"
+ },
+ "background": {
+  "value": "햇빛 드는 유럽풍 거리",
+  "source": "manual"
+ },
+ "outfit": {
+  "value": "검은 끈 상의, 붉은 꽃무늬 치마, 검은 긴 양말",
+  "source": "manual"
+ },
+ "expression": {
+  "value": "자신 있는 미소",
+  "intensity_percent": 40,
+  "source": "manual"
+ },
+ "palette": {
+  "value": [
+   {
+    "hex": "#804e4a",
+    "ratio": 0.279
+   },
+   {
+    "hex": "#9e8278",
+    "ratio": 0.229
+   },
+   {
+    "hex": "#433938",
+    "ratio": 0.218
+   },
+   {
+    "hex": "#c9aca0",
+    "ratio": 0.158
+   },
+   {
+    "hex": "#e7cdc0",
+    "ratio": 0.116
+   }
+  ],
+  "source": "auto"
+ },
+ "brightness": {
+  "value": 0.566,
+  "source": "auto"
+ },
+ "saturation": {
+  "value": 0.268,
+  "source": "auto"
+ },
+ "production": {
+  "tool": "ChatGPT image generation (detailed model name not shown)",
+  "group": "set_3",
+  "edit_after": null
+ },
+ "review_note": null
+}

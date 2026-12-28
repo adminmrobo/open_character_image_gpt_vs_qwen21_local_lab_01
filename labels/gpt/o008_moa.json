@@ -1,0 +1,283 @@
+{
+ "schema_version": "0.2",
+ "id": "o008_moa",
+ "image": "originals/gpt/o008_moa.webp",
+ "image_size": [
+  1024,
+  1536
+ ],
+ "coordinate": "normalized_top_left",
+ "characters": [
+  "moa"
+ ],
+ "ref_age": {
+  "value": 20,
+  "source": "design"
+ },
+ "camera": {
+  "shot": {
+   "value": "waist_up",
+   "ko": "허리 위",
+   "source": "manual"
+  },
+  "height": {
+   "value": "eye_level",
+   "ko": "눈높이",
+   "source": "manual"
+  },
+  "body_direction": {
+   "value": "three_quarter_screen_left",
+   "ko": "화면 왼쪽으로 비스듬히",
+   "source": "manual"
+  },
+  "gaze": {
+   "value": "screen_left",
+   "ko": "화면 왼쪽",
+   "source": "manual"
+  }
+ },
+ "people": [
+  {
+   "character": "moa",
+   "name_ko": "모아",
+   "box": {
+    "value": [
+     0.1022,
+     0.0242,
+     0.9964,
+     0.9948
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.3885,
+       0.2899
+      ],
+      "confidence": 0.999,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.4491,
+       0.2296
+      ],
+      "confidence": 0.998,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.329,
+       0.2563
+      ],
+      "confidence": 0.97,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.6176,
+       0.2366
+      ],
+      "confidence": 0.987,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.8676,
+       0.5
+      ],
+      "confidence": 0.997,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.3032,
+       0.4945
+      ],
+      "confidence": 0.995,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": [
+       0.8357,
+       0.8505
+      ],
+      "confidence": 0.933,
+      "visible": true
+     },
+     {
+      "name": "right_elbow",
+      "xy": [
+       0.2635,
+       0.8052
+      ],
+      "confidence": 0.98,
+      "visible": true
+     },
+     {
+      "name": "left_wrist",
+      "xy": [
+       0.9109,
+       0.9598
+      ],
+      "confidence": 0.848,
+      "visible": true
+     },
+     {
+      "name": "right_wrist",
+      "xy": [
+       0.3315,
+       0.565
+      ],
+      "confidence": 0.964,
+      "visible": true
+     },
+     {
+      "name": "left_hip",
+      "xy": [
+       0.6348,
+       0.9596
+      ],
+      "confidence": 0.859,
+      "visible": true
+     },
+     {
+      "name": "right_hip",
+      "xy": [
+       0.2575,
+       0.9362
+      ],
+      "confidence": 0.904,
+      "visible": true
+     },
+     {
+      "name": "left_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {
+     "right_elbow": 6,
+     "left_elbow": 152
+    },
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": -0.8,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": -5.3,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.3885,
+     0.2899
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.971,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.894,
+    "source": "computed"
+   }
+  }
+ ],
+ "action": {
+  "value": "앉아서 립스틱을 바름",
+  "source": "manual"
+ },
+ "background": {
+  "value": "파스텔빛 창가, 도시 풍경, 유리잔",
+  "source": "manual"
+ },
+ "outfit": {
+  "value": "남색 재킷, 흰 셔츠, 파란 넥타이, 남색 치마",
+  "source": "manual"
+ },
+ "expression": {
+  "value": "집중, 도도함",
+  "intensity_percent": 35,
+  "source": "manual"
+ },
+ "palette": {
+  "value": [
+   {
+    "hex": "#9988a6",
+    "ratio": 0.25
+   },
+   {
+    "hex": "#323858",
+    "ratio": 0.245
+   },
+   {
+    "hex": "#bcbcdd",
+    "ratio": 0.212
+   },
+   {
+    "hex": "#f4f1f9",
+    "ratio": 0.153
+   },
+   {
+    "hex": "#eccdd9",
+    "ratio": 0.141
+   }
+  ],
+  "source": "auto"
+ },
+ "brightness": {
+  "value": 0.73,
+  "source": "auto"
+ },
+ "saturation": {
+  "value": 0.27,
+  "source": "auto"
+ },
+ "production": {
+  "tool": "ChatGPT image generation (detailed model name not shown)",
+  "group": "set_1",
+  "edit_after": null
+ },
+ "review_note": null
+}

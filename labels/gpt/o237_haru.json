@@ -1,0 +1,286 @@
+{
+ "schema_version": "0.2",
+ "id": "o237_haru",
+ "image": "originals/gpt/o237_haru.webp",
+ "image_size": [
+  1024,
+  1536
+ ],
+ "coordinate": "normalized_top_left",
+ "characters": [
+  "haru"
+ ],
+ "ref_age": {
+  "value": 20,
+  "source": "design"
+ },
+ "camera": {
+  "shot": {
+   "value": "knee_up",
+   "ko": "무릎·허벅지 위",
+   "source": "manual"
+  },
+  "height": {
+   "value": "eye_level",
+   "ko": "눈높이",
+   "source": "manual"
+  },
+  "body_direction": {
+   "value": "front",
+   "ko": "정면",
+   "source": "manual"
+  },
+  "gaze": {
+   "value": "viewer",
+   "ko": "보는 사람",
+   "source": "manual"
+  }
+ },
+ "people": [
+  {
+   "character": "haru",
+   "name_ko": "하루",
+   "box": {
+    "value": [
+     0.1153,
+     0.0701,
+     0.8395,
+     0.995
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.4994,
+       0.2887
+      ],
+      "confidence": 0.998,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.5566,
+       0.2471
+      ],
+      "confidence": 0.995,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.4437,
+       0.2548
+      ],
+      "confidence": 0.982,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.6557,
+       0.2591
+      ],
+      "confidence": 0.948,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": [
+       0.3892,
+       0.2738
+      ],
+      "confidence": 0.644,
+      "visible": true
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.743,
+       0.4841
+      ],
+      "confidence": 0.997,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.3052,
+       0.4599
+      ],
+      "confidence": 0.993,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": [
+       0.7448,
+       0.7284
+      ],
+      "confidence": 0.973,
+      "visible": true
+     },
+     {
+      "name": "right_elbow",
+      "xy": [
+       0.2083,
+       0.669
+      ],
+      "confidence": 0.958,
+      "visible": true
+     },
+     {
+      "name": "left_wrist",
+      "xy": [
+       0.6057,
+       0.8428
+      ],
+      "confidence": 0.919,
+      "visible": true
+     },
+     {
+      "name": "right_wrist",
+      "xy": [
+       0.264,
+       0.815
+      ],
+      "confidence": 0.896,
+      "visible": true
+     },
+     {
+      "name": "left_hip",
+      "xy": [
+       0.591,
+       0.9088
+      ],
+      "confidence": 0.912,
+      "visible": true
+     },
+     {
+      "name": "right_hip",
+      "xy": [
+       0.3014,
+       0.8909
+      ],
+      "confidence": 0.903,
+      "visible": true
+     },
+     {
+      "name": "left_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {
+     "right_elbow": 149,
+     "left_elbow": 141
+    },
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": -4.7,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": -5.3,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.4994,
+     0.2887
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.925,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.724,
+    "source": "computed"
+   }
+  }
+ ],
+ "action": {
+  "value": "뒷짐을 지고 섬",
+  "source": "manual"
+ },
+ "background": {
+  "value": "눈 오는 도시 거리",
+  "source": "manual"
+ },
+ "outfit": {
+  "value": "붉고 검은 가죽 점퍼, 검은 셔츠, 붉은 바지",
+  "source": "manual"
+ },
+ "expression": {
+  "value": "담담함",
+  "intensity_percent": 15,
+  "source": "manual"
+ },
+ "palette": {
+  "value": [
+   {
+    "hex": "#272533",
+    "ratio": 0.253
+   },
+   {
+    "hex": "#876c83",
+    "ratio": 0.242
+   },
+   {
+    "hex": "#6f2f3c",
+    "ratio": 0.216
+   },
+   {
+    "hex": "#9c94b0",
+    "ratio": 0.162
+   },
+   {
+    "hex": "#bab4c9",
+    "ratio": 0.126
+   }
+  ],
+  "source": "auto"
+ },
+ "brightness": {
+  "value": 0.518,
+  "source": "auto"
+ },
+ "saturation": {
+  "value": 0.381,
+  "source": "auto"
+ },
+ "production": {
+  "tool": "ChatGPT image generation (detailed model name not shown)",
+  "group": "set_4",
+  "edit_after": null
+ },
+ "review_note": null
+}

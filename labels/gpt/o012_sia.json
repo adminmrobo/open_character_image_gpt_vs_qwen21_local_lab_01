@@ -1,0 +1,286 @@
+{
+ "schema_version": "0.2",
+ "id": "o012_sia",
+ "image": "originals/gpt/o012_sia.webp",
+ "image_size": [
+  1024,
+  1536
+ ],
+ "coordinate": "normalized_top_left",
+ "characters": [
+  "sia"
+ ],
+ "ref_age": {
+  "value": 20,
+  "source": "design"
+ },
+ "camera": {
+  "shot": {
+   "value": "knee_up",
+   "ko": "무릎·허벅지 위",
+   "source": "manual"
+  },
+  "height": {
+   "value": "eye_level",
+   "ko": "눈높이",
+   "source": "manual"
+  },
+  "body_direction": {
+   "value": "front",
+   "ko": "정면",
+   "source": "manual"
+  },
+  "gaze": {
+   "value": "viewer",
+   "ko": "보는 사람",
+   "source": "manual"
+  }
+ },
+ "people": [
+  {
+   "character": "sia",
+   "name_ko": "시아",
+   "box": {
+    "value": [
+     0.0092,
+     0.0581,
+     0.9915,
+     0.9937
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.5522,
+       0.3045
+      ],
+      "confidence": 0.998,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.6233,
+       0.2839
+      ],
+      "confidence": 0.992,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.5141,
+       0.2591
+      ],
+      "confidence": 0.989,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.6896,
+       0.3274
+      ],
+      "confidence": 0.84,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": [
+       0.4287,
+       0.2726
+      ],
+      "confidence": 0.792,
+      "visible": true
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.7127,
+       0.5202
+      ],
+      "confidence": 0.996,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.2814,
+       0.4936
+      ],
+      "confidence": 0.991,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": [
+       0.7559,
+       0.7844
+      ],
+      "confidence": 0.963,
+      "visible": true
+     },
+     {
+      "name": "right_elbow",
+      "xy": [
+       0.3248,
+       0.7657
+      ],
+      "confidence": 0.954,
+      "visible": true
+     },
+     {
+      "name": "left_wrist",
+      "xy": [
+       0.6332,
+       0.5874
+      ],
+      "confidence": 0.971,
+      "visible": true
+     },
+     {
+      "name": "right_wrist",
+      "xy": [
+       0.5669,
+       0.5807
+      ],
+      "confidence": 0.974,
+      "visible": true
+     },
+     {
+      "name": "left_hip",
+      "xy": [
+       0.6298,
+       0.9148
+      ],
+      "confidence": 0.739,
+      "visible": true
+     },
+     {
+      "name": "right_hip",
+      "xy": [
+       0.3411,
+       0.9125
+      ],
+      "confidence": 0.715,
+      "visible": true
+     },
+     {
+      "name": "left_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {
+     "right_elbow": 47,
+     "left_elbow": 16
+    },
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": -5.3,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": -0.7,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.5522,
+     0.3045
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.936,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.982,
+    "source": "computed"
+   }
+  }
+ ],
+ "action": {
+  "value": "두 손을 모으고 서 있음",
+  "source": "manual"
+ },
+ "background": {
+  "value": "푸른 눈빛 보케",
+  "source": "manual"
+ },
+ "outfit": {
+  "value": "흰 털 케이프, 흰 긴 드레스, 흰 털모자",
+  "source": "manual"
+ },
+ "expression": {
+  "value": "온화한 미소",
+  "intensity_percent": 40,
+  "source": "manual"
+ },
+ "palette": {
+  "value": [
+   {
+    "hex": "#bfbfd0",
+    "ratio": 0.274
+   },
+   {
+    "hex": "#9ca1ba",
+    "ratio": 0.238
+   },
+   {
+    "hex": "#565e77",
+    "ratio": 0.221
+   },
+   {
+    "hex": "#d3d0da",
+    "ratio": 0.148
+   },
+   {
+    "hex": "#eff1f5",
+    "ratio": 0.119
+   }
+  ],
+  "source": "auto"
+ },
+ "brightness": {
+  "value": 0.745,
+  "source": "auto"
+ },
+ "saturation": {
+  "value": 0.172,
+  "source": "auto"
+ },
+ "production": {
+  "tool": "ChatGPT image generation (detailed model name not shown)",
+  "group": "set_1",
+  "edit_after": null
+ },
+ "review_note": null
+}

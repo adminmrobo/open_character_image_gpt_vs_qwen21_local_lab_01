@@ -1,0 +1,285 @@
+{
+ "schema_version": "0.2",
+ "id": "o260_sia",
+ "image": "originals/gpt/o260_sia.webp",
+ "image_size": [
+  1024,
+  1536
+ ],
+ "coordinate": "normalized_top_left",
+ "characters": [
+  "sia"
+ ],
+ "ref_age": {
+  "value": 20,
+  "source": "design"
+ },
+ "camera": {
+  "shot": {
+   "value": "knee_up",
+   "ko": "무릎·허벅지 위",
+   "source": "manual"
+  },
+  "height": {
+   "value": "low",
+   "ko": "낮음(올려다봄)",
+   "source": "manual"
+  },
+  "body_direction": {
+   "value": "three_quarter_screen_left",
+   "ko": "화면 왼쪽으로 비스듬히",
+   "source": "manual"
+  },
+  "gaze": {
+   "value": "viewer",
+   "ko": "보는 사람",
+   "source": "manual"
+  }
+ },
+ "people": [
+  {
+   "character": "sia",
+   "name_ko": "시아",
+   "box": {
+    "value": [
+     0.0912,
+     0.0345,
+     0.9435,
+     0.9959
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.495,
+       0.1905
+      ],
+      "confidence": 0.997,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.5317,
+       0.1732
+      ],
+      "confidence": 0.974,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.458,
+       0.1606
+      ],
+      "confidence": 0.997,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.5624,
+       0.1952
+      ],
+      "confidence": 0.41,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": [
+       0.3829,
+       0.1693
+      ],
+      "confidence": 0.973,
+      "visible": true
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.5714,
+       0.3093
+      ],
+      "confidence": 0.931,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.3297,
+       0.2805
+      ],
+      "confidence": 0.997,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_elbow",
+      "xy": [
+       0.1462,
+       0.4151
+      ],
+      "confidence": 0.988,
+      "visible": true
+     },
+     {
+      "name": "left_wrist",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_wrist",
+      "xy": [
+       0.3127,
+       0.5035
+      ],
+      "confidence": 0.965,
+      "visible": true
+     },
+     {
+      "name": "left_hip",
+      "xy": [
+       0.6167,
+       0.6295
+      ],
+      "confidence": 0.959,
+      "visible": true
+     },
+     {
+      "name": "right_hip",
+      "xy": [
+       0.44,
+       0.638
+      ],
+      "confidence": 0.993,
+      "visible": true
+     },
+     {
+      "name": "left_knee",
+      "xy": [
+       0.7623,
+       0.9313
+      ],
+      "confidence": 0.49,
+      "visible": true
+     },
+     {
+      "name": "right_knee",
+      "xy": [
+       0.4396,
+       0.9507
+      ],
+      "confidence": 0.831,
+      "visible": true
+     },
+     {
+      "name": "left_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {
+     "right_elbow": 86
+    },
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": -10.1,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": 4.1,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.495,
+     0.1905
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.961,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.852,
+    "source": "computed"
+   }
+  }
+ ],
+ "action": {
+  "value": "허리에 손을 얹고 섬",
+  "source": "manual"
+ },
+ "background": {
+  "value": "노을 진 바닷가, 해바라기",
+  "source": "manual"
+ },
+ "outfit": {
+  "value": "흰색 푸른 꽃무늬 짧은 원피스, 밀짚모자",
+  "source": "manual"
+ },
+ "expression": {
+  "value": "부드러운 미소",
+  "intensity_percent": 40,
+  "source": "manual"
+ },
+ "palette": {
+  "value": [
+   {
+    "hex": "#9e929e",
+    "ratio": 0.27
+   },
+   {
+    "hex": "#c0aaaf",
+    "ratio": 0.234
+   },
+   {
+    "hex": "#65524c",
+    "ratio": 0.203
+   },
+   {
+    "hex": "#ccbdc5",
+    "ratio": 0.173
+   },
+   {
+    "hex": "#e5d0c5",
+    "ratio": 0.121
+   }
+  ],
+  "source": "auto"
+ },
+ "brightness": {
+  "value": 0.72,
+  "source": "auto"
+ },
+ "saturation": {
+  "value": 0.278,
+  "source": "auto"
+ },
+ "production": {
+  "tool": "ChatGPT image generation (detailed model name not shown)",
+  "group": "set_4",
+  "edit_after": null
+ },
+ "review_note": null
+}

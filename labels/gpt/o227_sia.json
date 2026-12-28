@@ -1,0 +1,292 @@
+{
+ "schema_version": "0.2",
+ "id": "o227_sia",
+ "image": "originals/gpt/o227_sia.webp",
+ "image_size": [
+  1024,
+  1536
+ ],
+ "coordinate": "normalized_top_left",
+ "characters": [
+  "sia"
+ ],
+ "ref_age": {
+  "value": 20,
+  "source": "design"
+ },
+ "camera": {
+  "shot": {
+   "value": "knee_up",
+   "ko": "무릎·허벅지 위",
+   "source": "manual"
+  },
+  "height": {
+   "value": "eye_level",
+   "ko": "눈높이",
+   "source": "manual"
+  },
+  "body_direction": {
+   "value": "front",
+   "ko": "정면",
+   "source": "manual"
+  },
+  "gaze": {
+   "value": "viewer",
+   "ko": "보는 사람",
+   "source": "manual"
+  }
+ },
+ "people": [
+  {
+   "character": "sia",
+   "name_ko": "시아",
+   "box": {
+    "value": [
+     0.0152,
+     0.0119,
+     0.9827,
+     0.9946
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.4611,
+       0.1905
+      ],
+      "confidence": 0.999,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.5004,
+       0.1576
+      ],
+      "confidence": 0.996,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.4122,
+       0.1688
+      ],
+      "confidence": 0.988,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.5863,
+       0.1671
+      ],
+      "confidence": 0.953,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": [
+       0.3677,
+       0.1917
+      ],
+      "confidence": 0.696,
+      "visible": true
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.7044,
+       0.3485
+      ],
+      "confidence": 0.999,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.3338,
+       0.3479
+      ],
+      "confidence": 0.999,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": [
+       0.7258,
+       0.5834
+      ],
+      "confidence": 0.993,
+      "visible": true
+     },
+     {
+      "name": "right_elbow",
+      "xy": [
+       0.2972,
+       0.578
+      ],
+      "confidence": 0.997,
+      "visible": true
+     },
+     {
+      "name": "left_wrist",
+      "xy": [
+       0.7841,
+       0.7725
+      ],
+      "confidence": 0.991,
+      "visible": true
+     },
+     {
+      "name": "right_wrist",
+      "xy": [
+       0.1854,
+       0.7709
+      ],
+      "confidence": 0.996,
+      "visible": true
+     },
+     {
+      "name": "left_hip",
+      "xy": [
+       0.608,
+       0.7073
+      ],
+      "confidence": 0.995,
+      "visible": true
+     },
+     {
+      "name": "right_hip",
+      "xy": [
+       0.3946,
+       0.6959
+      ],
+      "confidence": 0.996,
+      "visible": true
+     },
+     {
+      "name": "left_knee",
+      "xy": [
+       0.5948,
+       0.8924
+      ],
+      "confidence": 0.79,
+      "visible": true
+     },
+     {
+      "name": "right_knee",
+      "xy": [
+       0.509,
+       0.8503
+      ],
+      "confidence": 0.848,
+      "visible": true
+     },
+     {
+      "name": "left_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {
+     "right_elbow": 165,
+     "left_elbow": 172
+    },
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": -0.1,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": -4.6,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.4611,
+     0.1905
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.983,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.968,
+    "source": "computed"
+   }
+  }
+ ],
+ "action": {
+  "value": "탁자에 걸터앉아 두 손을 짚음",
+  "source": "manual"
+ },
+ "background": {
+  "value": "햇빛 드는 도서관 카페",
+  "source": "manual"
+ },
+ "outfit": {
+  "value": "회색 터틀넥, 회색 긴 치마",
+  "source": "manual"
+ },
+ "expression": {
+  "value": "온화한 웃음",
+  "intensity_percent": 50,
+  "source": "manual"
+ },
+ "palette": {
+  "value": [
+   {
+    "hex": "#82645b",
+    "ratio": 0.256
+   },
+   {
+    "hex": "#483939",
+    "ratio": 0.236
+   },
+   {
+    "hex": "#b08d82",
+    "ratio": 0.233
+   },
+   {
+    "hex": "#d9b5a4",
+    "ratio": 0.153
+   },
+   {
+    "hex": "#f1dccb",
+    "ratio": 0.122
+   }
+  ],
+  "source": "auto"
+ },
+ "brightness": {
+  "value": 0.6,
+  "source": "auto"
+ },
+ "saturation": {
+  "value": 0.248,
+  "source": "auto"
+ },
+ "production": {
+  "tool": "ChatGPT image generation (detailed model name not shown)",
+  "group": "set_3",
+  "edit_after": null
+ },
+ "review_note": null
+}

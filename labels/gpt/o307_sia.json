@@ -1,0 +1,286 @@
+{
+ "schema_version": "0.2",
+ "id": "o307_sia",
+ "image": "originals/gpt/o307_sia.webp",
+ "image_size": [
+  1024,
+  1536
+ ],
+ "coordinate": "normalized_top_left",
+ "characters": [
+  "sia"
+ ],
+ "ref_age": {
+  "value": 20,
+  "source": "design"
+ },
+ "camera": {
+  "shot": {
+   "value": "knee_up",
+   "ko": "무릎·허벅지 위",
+   "source": "manual"
+  },
+  "height": {
+   "value": "eye_level",
+   "ko": "눈높이",
+   "source": "manual"
+  },
+  "body_direction": {
+   "value": "front",
+   "ko": "정면",
+   "source": "manual"
+  },
+  "gaze": {
+   "value": "viewer",
+   "ko": "보는 사람",
+   "source": "manual"
+  }
+ },
+ "people": [
+  {
+   "character": "sia",
+   "name_ko": "시아",
+   "box": {
+    "value": [
+     0.0023,
+     0.0007,
+     0.9979,
+     0.9931
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.4834,
+       0.1917
+      ],
+      "confidence": 0.999,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.5293,
+       0.1629
+      ],
+      "confidence": 0.984,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.4371,
+       0.1548
+      ],
+      "confidence": 0.998,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.5705,
+       0.1695
+      ],
+      "confidence": 0.568,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": [
+       0.3455,
+       0.1516
+      ],
+      "confidence": 0.985,
+      "visible": true
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.5792,
+       0.3263
+      ],
+      "confidence": 0.999,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.2571,
+       0.3247
+      ],
+      "confidence": 0.998,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": [
+       0.6684,
+       0.5224
+      ],
+      "confidence": 0.993,
+      "visible": true
+     },
+     {
+      "name": "right_elbow",
+      "xy": [
+       0.2143,
+       0.5334
+      ],
+      "confidence": 0.985,
+      "visible": true
+     },
+     {
+      "name": "left_wrist",
+      "xy": [
+       0.8358,
+       0.522
+      ],
+      "confidence": 0.972,
+      "visible": true
+     },
+     {
+      "name": "right_wrist",
+      "xy": [
+       0.0118,
+       0.5571
+      ],
+      "confidence": 0.957,
+      "visible": true
+     },
+     {
+      "name": "left_hip",
+      "xy": [
+       0.5785,
+       0.7354
+      ],
+      "confidence": 0.988,
+      "visible": true
+     },
+     {
+      "name": "right_hip",
+      "xy": [
+       0.3532,
+       0.744
+      ],
+      "confidence": 0.985,
+      "visible": true
+     },
+     {
+      "name": "left_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {
+     "right_elbow": 108,
+     "left_elbow": 107
+    },
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": -0.4,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": 3.3,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.4834,
+     0.1917
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.992,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.996,
+    "source": "computed"
+   }
+  }
+ ],
+ "action": {
+  "value": "바 테이블에 두 팔을 기댐",
+  "source": "manual"
+ },
+ "background": {
+  "value": "병이 늘어선 어두운 바",
+  "source": "manual"
+ },
+ "outfit": {
+  "value": "흰 블라우스, 검은 코르셋, 검은 짧은 치마",
+  "source": "manual"
+ },
+ "expression": {
+  "value": "차분함",
+  "intensity_percent": 15,
+  "source": "manual"
+ },
+ "palette": {
+  "value": [
+   {
+    "hex": "#a98673",
+    "ratio": 0.227
+   },
+   {
+    "hex": "#4e3424",
+    "ratio": 0.214
+   },
+   {
+    "hex": "#221816",
+    "ratio": 0.194
+   },
+   {
+    "hex": "#171110",
+    "ratio": 0.192
+   },
+   {
+    "hex": "#2d1b12",
+    "ratio": 0.172
+   }
+  ],
+  "source": "auto"
+ },
+ "brightness": {
+  "value": 0.308,
+  "source": "auto"
+ },
+ "saturation": {
+  "value": 0.424,
+  "source": "auto"
+ },
+ "production": {
+  "tool": "ChatGPT image generation (detailed model name not shown)",
+  "group": "set_5",
+  "edit_after": "테두리 잘라 냄"
+ },
+ "review_note": null
+}

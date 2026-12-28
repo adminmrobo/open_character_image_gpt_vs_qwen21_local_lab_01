@@ -1,0 +1,286 @@
+{
+ "schema_version": "0.2",
+ "id": "o048_sia",
+ "image": "originals/gpt/o048_sia.webp",
+ "image_size": [
+  1024,
+  1536
+ ],
+ "coordinate": "normalized_top_left",
+ "characters": [
+  "sia"
+ ],
+ "ref_age": {
+  "value": 20,
+  "source": "design"
+ },
+ "camera": {
+  "shot": {
+   "value": "knee_up",
+   "ko": "무릎·허벅지 위",
+   "source": "manual"
+  },
+  "height": {
+   "value": "eye_level",
+   "ko": "눈높이",
+   "source": "manual"
+  },
+  "body_direction": {
+   "value": "three_quarter_screen_right",
+   "ko": "화면 오른쪽으로 비스듬히",
+   "source": "manual"
+  },
+  "gaze": {
+   "value": "viewer",
+   "ko": "보는 사람",
+   "source": "manual"
+  }
+ },
+ "people": [
+  {
+   "character": "sia",
+   "name_ko": "시아",
+   "box": {
+    "value": [
+     0.0026,
+     0.0032,
+     0.9228,
+     0.9939
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.4271,
+       0.2498
+      ],
+      "confidence": 0.998,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.4918,
+       0.2214
+      ],
+      "confidence": 0.985,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.3706,
+       0.2063
+      ],
+      "confidence": 0.992,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.5634,
+       0.2509
+      ],
+      "confidence": 0.654,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": [
+       0.2736,
+       0.2213
+      ],
+      "confidence": 0.849,
+      "visible": true
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.5924,
+       0.4283
+      ],
+      "confidence": 0.982,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.2003,
+       0.4415
+      ],
+      "confidence": 0.992,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": [
+       0.7271,
+       0.5975
+      ],
+      "confidence": 0.883,
+      "visible": true
+     },
+     {
+      "name": "right_elbow",
+      "xy": [
+       0.2404,
+       0.7173
+      ],
+      "confidence": 0.982,
+      "visible": true
+     },
+     {
+      "name": "left_wrist",
+      "xy": [
+       0.7965,
+       0.5778
+      ],
+      "confidence": 0.904,
+      "visible": true
+     },
+     {
+      "name": "right_wrist",
+      "xy": [
+       0.6612,
+       0.762
+      ],
+      "confidence": 0.983,
+      "visible": true
+     },
+     {
+      "name": "left_hip",
+      "xy": [
+       0.5676,
+       0.9036
+      ],
+      "confidence": 0.743,
+      "visible": true
+     },
+     {
+      "name": "right_hip",
+      "xy": [
+       0.2963,
+       0.9223
+      ],
+      "confidence": 0.831,
+      "visible": true
+     },
+     {
+      "name": "left_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {
+     "right_elbow": 105,
+     "left_elbow": 95
+    },
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": 2.9,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": 5.9,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.4271,
+     0.2498
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.991,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.92,
+    "source": "computed"
+   }
+  }
+ ],
+ "action": {
+  "value": "왼손으로 선물 상자를 내밈",
+  "source": "manual"
+ },
+ "background": {
+  "value": "금빛 야외 장터",
+  "source": "manual"
+ },
+ "outfit": {
+  "value": "붉은 체크 케이프와 원피스, 산타 모자, 흰 가방",
+  "source": "manual"
+ },
+ "expression": {
+  "value": "환한 웃음",
+  "intensity_percent": 75,
+  "source": "manual"
+ },
+ "palette": {
+  "value": [
+   {
+    "hex": "#37222c",
+    "ratio": 0.267
+   },
+   {
+    "hex": "#763231",
+    "ratio": 0.251
+   },
+   {
+    "hex": "#b77d62",
+    "ratio": 0.189
+   },
+   {
+    "hex": "#e4b493",
+    "ratio": 0.171
+   },
+   {
+    "hex": "#f6d8af",
+    "ratio": 0.122
+   }
+  ],
+  "source": "auto"
+ },
+ "brightness": {
+  "value": 0.591,
+  "source": "auto"
+ },
+ "saturation": {
+  "value": 0.463,
+  "source": "auto"
+ },
+ "production": {
+  "tool": "ChatGPT image generation (detailed model name not shown)",
+  "group": "set_1",
+  "edit_after": null
+ },
+ "review_note": null
+}

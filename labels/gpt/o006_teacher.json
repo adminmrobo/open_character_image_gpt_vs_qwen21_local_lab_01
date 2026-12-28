@@ -1,0 +1,288 @@
+{
+ "schema_version": "0.2",
+ "id": "o006_teacher",
+ "image": "originals/gpt/o006_teacher.webp",
+ "image_size": [
+  1024,
+  1536
+ ],
+ "coordinate": "normalized_top_left",
+ "characters": [
+  "teacher"
+ ],
+ "ref_age": {
+  "value": 20,
+  "source": "design"
+ },
+ "camera": {
+  "shot": {
+   "value": "knee_up",
+   "ko": "무릎·허벅지 위",
+   "source": "manual"
+  },
+  "height": {
+   "value": "eye_level",
+   "ko": "눈높이",
+   "source": "manual"
+  },
+  "body_direction": {
+   "value": "three_quarter_screen_left",
+   "ko": "화면 왼쪽으로 비스듬히",
+   "source": "manual"
+  },
+  "gaze": {
+   "value": "viewer",
+   "ko": "보는 사람",
+   "source": "manual"
+  }
+ },
+ "people": [
+  {
+   "character": "teacher",
+   "name_ko": "작화선생",
+   "box": {
+    "value": [
+     0.1387,
+     0.009,
+     0.7923,
+     0.9947
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.5111,
+       0.1948
+      ],
+      "confidence": 0.997,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.5542,
+       0.1629
+      ],
+      "confidence": 0.994,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.4692,
+       0.168
+      ],
+      "confidence": 0.973,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.6296,
+       0.1692
+      ],
+      "confidence": 0.941,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": [
+       0.4343,
+       0.1795
+      ],
+      "confidence": 0.489,
+      "visible": true
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.6313,
+       0.2865
+      ],
+      "confidence": 0.99,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.3796,
+       0.2812
+      ],
+      "confidence": 0.984,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": [
+       0.3246,
+       0.314
+      ],
+      "confidence": 0.943,
+      "visible": true
+     },
+     {
+      "name": "right_elbow",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_wrist",
+      "xy": [
+       0.2975,
+       0.2753
+      ],
+      "confidence": 0.95,
+      "visible": true
+     },
+     {
+      "name": "right_wrist",
+      "xy": [
+       0.4047,
+       0.3242
+      ],
+      "confidence": 0.927,
+      "visible": true
+     },
+     {
+      "name": "left_hip",
+      "xy": [
+       0.5476,
+       0.6497
+      ],
+      "confidence": 0.992,
+      "visible": true
+     },
+     {
+      "name": "right_hip",
+      "xy": [
+       0.3556,
+       0.6427
+      ],
+      "confidence": 0.991,
+      "visible": true
+     },
+     {
+      "name": "left_knee",
+      "xy": [
+       0.5758,
+       0.9538
+      ],
+      "confidence": 0.851,
+      "visible": true
+     },
+     {
+      "name": "right_knee",
+      "xy": [
+       0.3676,
+       0.9305
+      ],
+      "confidence": 0.833,
+      "visible": true
+     },
+     {
+      "name": "left_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {
+     "left_elbow": 107
+    },
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": -1.8,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": -3.1,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.5111,
+     0.1948
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.986,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.654,
+    "source": "computed"
+   }
+  }
+ ],
+ "action": {
+  "value": "두 팔을 어깨 높이로 포개고 한쪽 무릎을 듦",
+  "source": "manual"
+ },
+ "background": {
+  "value": "금빛 트리와 선물 상자",
+  "source": "manual"
+ },
+ "outfit": {
+  "value": "빨간 산타 원피스(허벅지 길이), 허리띠, 산타 모자",
+  "source": "manual"
+ },
+ "expression": {
+  "value": "여유 있는 옅은 미소",
+  "intensity_percent": 35,
+  "source": "manual"
+ },
+ "palette": {
+  "value": [
+   {
+    "hex": "#a46643",
+    "ratio": 0.267
+   },
+   {
+    "hex": "#e1bb9a",
+    "ratio": 0.215
+   },
+   {
+    "hex": "#2e211c",
+    "ratio": 0.209
+   },
+   {
+    "hex": "#5d2016",
+    "ratio": 0.182
+   },
+   {
+    "hex": "#793520",
+    "ratio": 0.126
+   }
+  ],
+  "source": "auto"
+ },
+ "brightness": {
+  "value": 0.534,
+  "source": "auto"
+ },
+ "saturation": {
+  "value": 0.513,
+  "source": "auto"
+ },
+ "production": {
+  "tool": "ChatGPT image generation (detailed model name not shown)",
+  "group": "set_1",
+  "edit_after": null
+ },
+ "review_note": null
+}

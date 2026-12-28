@@ -1,0 +1,286 @@
+{
+ "schema_version": "0.2",
+ "id": "o184_teacher",
+ "image": "originals/gpt/o184_teacher.webp",
+ "image_size": [
+  1024,
+  1536
+ ],
+ "coordinate": "normalized_top_left",
+ "characters": [
+  "teacher"
+ ],
+ "ref_age": {
+  "value": 20,
+  "source": "design"
+ },
+ "camera": {
+  "shot": {
+   "value": "waist_up",
+   "ko": "허리 위",
+   "source": "manual"
+  },
+  "height": {
+   "value": "eye_level",
+   "ko": "눈높이",
+   "source": "manual"
+  },
+  "body_direction": {
+   "value": "three_quarter_screen_left",
+   "ko": "화면 왼쪽으로 비스듬히",
+   "source": "manual"
+  },
+  "gaze": {
+   "value": "viewer",
+   "ko": "보는 사람",
+   "source": "manual"
+  }
+ },
+ "people": [
+  {
+   "character": "teacher",
+   "name_ko": "작화선생",
+   "box": {
+    "value": [
+     0.0919,
+     0.0054,
+     0.9964,
+     0.9944
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.4108,
+       0.2766
+      ],
+      "confidence": 0.997,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.4692,
+       0.2193
+      ],
+      "confidence": 0.996,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.3399,
+       0.2425
+      ],
+      "confidence": 0.977,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.6019,
+       0.226
+      ],
+      "confidence": 0.965,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": [
+       0.2948,
+       0.2767
+      ],
+      "confidence": 0.56,
+      "visible": true
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.7233,
+       0.468
+      ],
+      "confidence": 0.993,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.2824,
+       0.5272
+      ],
+      "confidence": 0.993,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": [
+       0.8679,
+       0.8012
+      ],
+      "confidence": 0.874,
+      "visible": true
+     },
+     {
+      "name": "right_elbow",
+      "xy": [
+       0.3689,
+       0.8271
+      ],
+      "confidence": 0.895,
+      "visible": true
+     },
+     {
+      "name": "left_wrist",
+      "xy": [
+       0.9482,
+       0.9889
+      ],
+      "confidence": 0.579,
+      "visible": true
+     },
+     {
+      "name": "right_wrist",
+      "xy": [
+       0.2002,
+       0.8498
+      ],
+      "confidence": 0.7,
+      "visible": true
+     },
+     {
+      "name": "left_hip",
+      "xy": [
+       0.7504,
+       0.9425
+      ],
+      "confidence": 0.597,
+      "visible": true
+     },
+     {
+      "name": "right_hip",
+      "xy": [
+       0.4752,
+       0.9717
+      ],
+      "confidence": 0.634,
+      "visible": true
+     },
+     {
+      "name": "left_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {
+     "right_elbow": 91,
+     "left_elbow": 180
+    },
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": 11.4,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": 9.0,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.4108,
+     0.2766
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.989,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.904,
+    "source": "computed"
+   }
+  }
+ ],
+ "action": {
+  "value": "파란 서류철을 들고 몸을 기울임",
+  "source": "manual"
+ },
+ "background": {
+  "value": "병실 커튼 앞",
+  "source": "manual"
+ },
+ "outfit": {
+  "value": "흰 간호복과 모자",
+  "source": "manual"
+ },
+ "expression": {
+  "value": "친절한 웃음",
+  "intensity_percent": 60,
+  "source": "manual"
+ },
+ "palette": {
+  "value": [
+   {
+    "hex": "#eeecef",
+    "ratio": 0.261
+   },
+   {
+    "hex": "#d3cdcd",
+    "ratio": 0.204
+   },
+   {
+    "hex": "#b8a8ad",
+    "ratio": 0.186
+   },
+   {
+    "hex": "#4f5564",
+    "ratio": 0.177
+   },
+   {
+    "hex": "#979fa8",
+    "ratio": 0.171
+   }
+  ],
+  "source": "auto"
+ },
+ "brightness": {
+  "value": 0.724,
+  "source": "auto"
+ },
+ "saturation": {
+  "value": 0.129,
+  "source": "auto"
+ },
+ "production": {
+  "tool": "ChatGPT image generation (detailed model name not shown)",
+  "group": "set_3",
+  "edit_after": null
+ },
+ "review_note": null
+}

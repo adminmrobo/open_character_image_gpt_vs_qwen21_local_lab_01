@@ -1,0 +1,289 @@
+{
+ "schema_version": "0.2",
+ "id": "o007_haru",
+ "image": "originals/gpt/o007_haru.webp",
+ "image_size": [
+  1024,
+  1536
+ ],
+ "coordinate": "normalized_top_left",
+ "characters": [
+  "haru"
+ ],
+ "ref_age": {
+  "value": 20,
+  "source": "design"
+ },
+ "camera": {
+  "shot": {
+   "value": "knee_up",
+   "ko": "무릎·허벅지 위",
+   "source": "manual"
+  },
+  "height": {
+   "value": "eye_level",
+   "ko": "눈높이",
+   "source": "manual"
+  },
+  "body_direction": {
+   "value": "three_quarter_screen_left",
+   "ko": "화면 왼쪽으로 비스듬히",
+   "source": "manual"
+  },
+  "gaze": {
+   "value": "viewer",
+   "ko": "보는 사람",
+   "source": "manual"
+  }
+ },
+ "people": [
+  {
+   "character": "haru",
+   "name_ko": "하루",
+   "box": {
+    "value": [
+     0.0065,
+     0.0423,
+     0.9996,
+     0.9943
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.4265,
+       0.2711
+      ],
+      "confidence": 0.998,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.4767,
+       0.2307
+      ],
+      "confidence": 0.998,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.3803,
+       0.2429
+      ],
+      "confidence": 0.964,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.5962,
+       0.2251
+      ],
+      "confidence": 0.982,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.7413,
+       0.4319
+      ],
+      "confidence": 0.997,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.414,
+       0.4096
+      ],
+      "confidence": 0.996,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": [
+       0.6354,
+       0.7119
+      ],
+      "confidence": 0.985,
+      "visible": true
+     },
+     {
+      "name": "right_elbow",
+      "xy": [
+       0.358,
+       0.5975
+      ],
+      "confidence": 0.983,
+      "visible": true
+     },
+     {
+      "name": "left_wrist",
+      "xy": [
+       0.2821,
+       0.6222
+      ],
+      "confidence": 0.988,
+      "visible": true
+     },
+     {
+      "name": "right_wrist",
+      "xy": [
+       0.1989,
+       0.4974
+      ],
+      "confidence": 0.984,
+      "visible": true
+     },
+     {
+      "name": "left_hip",
+      "xy": [
+       0.6768,
+       0.8542
+      ],
+      "confidence": 0.954,
+      "visible": true
+     },
+     {
+      "name": "right_hip",
+      "xy": [
+       0.4678,
+       0.8131
+      ],
+      "confidence": 0.963,
+      "visible": true
+     },
+     {
+      "name": "left_knee",
+      "xy": [
+       0.2943,
+       0.9414
+      ],
+      "confidence": 0.44,
+      "visible": true
+     },
+     {
+      "name": "right_knee",
+      "xy": [
+       0.1634,
+       0.8728
+      ],
+      "confidence": 0.455,
+      "visible": true
+     },
+     {
+      "name": "left_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {
+     "right_elbow": 58,
+     "left_elbow": 83
+    },
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": -5.8,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": -16.4,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.4265,
+     0.2711
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.952,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.993,
+    "source": "computed"
+   }
+  }
+ ],
+ "action": {
+  "value": "탁자에 앉아 검은 가방에 두 손을 올림",
+  "source": "manual"
+ },
+ "background": {
+  "value": "식물이 있는 밝은 카페",
+  "source": "manual"
+ },
+ "outfit": {
+  "value": "검은 재킷, 흰 터틀넥, 베이지 긴 치마",
+  "source": "manual"
+ },
+ "expression": {
+  "value": "부드러운 미소",
+  "intensity_percent": 45,
+  "source": "manual"
+ },
+ "palette": {
+  "value": [
+   {
+    "hex": "#2c293c",
+    "ratio": 0.28
+   },
+   {
+    "hex": "#bb8c8a",
+    "ratio": 0.239
+   },
+   {
+    "hex": "#815a62",
+    "ratio": 0.201
+   },
+   {
+    "hex": "#d6b6ad",
+    "ratio": 0.149
+   },
+   {
+    "hex": "#f4e6db",
+    "ratio": 0.131
+   }
+  ],
+  "source": "auto"
+ },
+ "brightness": {
+  "value": 0.602,
+  "source": "auto"
+ },
+ "saturation": {
+  "value": 0.276,
+  "source": "auto"
+ },
+ "production": {
+  "tool": "ChatGPT image generation (detailed model name not shown)",
+  "group": "set_1",
+  "edit_after": null
+ },
+ "review_note": null
+}

@@ -1,0 +1,292 @@
+{
+ "schema_version": "0.2",
+ "id": "o083_haru",
+ "image": "originals/gpt/o083_haru.webp",
+ "image_size": [
+  1024,
+  1536
+ ],
+ "coordinate": "normalized_top_left",
+ "characters": [
+  "haru"
+ ],
+ "ref_age": {
+  "value": 20,
+  "source": "design"
+ },
+ "camera": {
+  "shot": {
+   "value": "knee_up",
+   "ko": "무릎·허벅지 위",
+   "source": "manual"
+  },
+  "height": {
+   "value": "eye_level",
+   "ko": "눈높이",
+   "source": "manual"
+  },
+  "body_direction": {
+   "value": "front",
+   "ko": "정면",
+   "source": "manual"
+  },
+  "gaze": {
+   "value": "viewer",
+   "ko": "보는 사람",
+   "source": "manual"
+  }
+ },
+ "people": [
+  {
+   "character": "haru",
+   "name_ko": "하루",
+   "box": {
+    "value": [
+     0,
+     0.0724,
+     0.9991,
+     0.9949
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.5051,
+       0.2313
+      ],
+      "confidence": 0.999,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.5415,
+       0.1961
+      ],
+      "confidence": 0.995,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.4482,
+       0.2068
+      ],
+      "confidence": 0.995,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.6084,
+       0.2059
+      ],
+      "confidence": 0.85,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": [
+       0.3929,
+       0.2306
+      ],
+      "confidence": 0.839,
+      "visible": true
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.6888,
+       0.3361
+      ],
+      "confidence": 0.998,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.3441,
+       0.3458
+      ],
+      "confidence": 0.997,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": [
+       0.7724,
+       0.388
+      ],
+      "confidence": 0.988,
+      "visible": true
+     },
+     {
+      "name": "right_elbow",
+      "xy": [
+       0.246,
+       0.3748
+      ],
+      "confidence": 0.991,
+      "visible": true
+     },
+     {
+      "name": "left_wrist",
+      "xy": [
+       0.8379,
+       0.3953
+      ],
+      "confidence": 0.984,
+      "visible": true
+     },
+     {
+      "name": "right_wrist",
+      "xy": [
+       0.1683,
+       0.3709
+      ],
+      "confidence": 0.988,
+      "visible": true
+     },
+     {
+      "name": "left_hip",
+      "xy": [
+       0.6063,
+       0.6963
+      ],
+      "confidence": 0.997,
+      "visible": true
+     },
+     {
+      "name": "right_hip",
+      "xy": [
+       0.3865,
+       0.6964
+      ],
+      "confidence": 0.998,
+      "visible": true
+     },
+     {
+      "name": "left_knee",
+      "xy": [
+       0.6198,
+       0.9522
+      ],
+      "confidence": 0.841,
+      "visible": true
+     },
+     {
+      "name": "right_knee",
+      "xy": [
+       0.414,
+       0.9439
+      ],
+      "confidence": 0.859,
+      "visible": true
+     },
+     {
+      "name": "left_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {
+     "right_elbow": 152,
+     "left_elbow": 147
+    },
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": 2.4,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": 0.0,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.5051,
+     0.2313
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.922,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.999,
+    "source": "computed"
+   }
+  }
+ ],
+ "action": {
+  "value": "앉아서 두 팔을 앞으로 벌림, 무릎에 케이크",
+  "source": "manual"
+ },
+ "background": {
+  "value": "분홍 풍선과 선물",
+  "source": "manual"
+ },
+ "outfit": {
+  "value": "흰 블라우스, 남색 멜빵 치마, 검은 스타킹",
+  "source": "manual"
+ },
+ "expression": {
+  "value": "환한 웃음",
+  "intensity_percent": 85,
+  "source": "manual"
+ },
+ "palette": {
+  "value": [
+   {
+    "hex": "#c06e83",
+    "ratio": 0.254
+   },
+   {
+    "hex": "#542f4b",
+    "ratio": 0.232
+   },
+   {
+    "hex": "#e3acba",
+    "ratio": 0.222
+   },
+   {
+    "hex": "#f6e1e4",
+    "ratio": 0.149
+   },
+   {
+    "hex": "#fefcfd",
+    "ratio": 0.143
+   }
+  ],
+  "source": "auto"
+ },
+ "brightness": {
+  "value": 0.76,
+  "source": "auto"
+ },
+ "saturation": {
+  "value": 0.324,
+  "source": "auto"
+ },
+ "production": {
+  "tool": "ChatGPT image generation (detailed model name not shown)",
+  "group": "set_2",
+  "edit_after": null
+ },
+ "review_note": null
+}

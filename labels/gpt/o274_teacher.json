@@ -1,0 +1,283 @@
+{
+ "schema_version": "0.2",
+ "id": "o274_teacher",
+ "image": "originals/gpt/o274_teacher.webp",
+ "image_size": [
+  1024,
+  1536
+ ],
+ "coordinate": "normalized_top_left",
+ "characters": [
+  "teacher"
+ ],
+ "ref_age": {
+  "value": 20,
+  "source": "design"
+ },
+ "camera": {
+  "shot": {
+   "value": "knee_up",
+   "ko": "무릎·허벅지 위",
+   "source": "manual"
+  },
+  "height": {
+   "value": "eye_level",
+   "ko": "눈높이",
+   "source": "manual"
+  },
+  "body_direction": {
+   "value": "three_quarter_screen_right",
+   "ko": "화면 오른쪽으로 비스듬히",
+   "source": "manual"
+  },
+  "gaze": {
+   "value": "viewer",
+   "ko": "보는 사람",
+   "source": "manual"
+  }
+ },
+ "people": [
+  {
+   "character": "teacher",
+   "name_ko": "작화선생",
+   "box": {
+    "value": [
+     0.2333,
+     0.0735,
+     0.7948,
+     0.9949
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.5568,
+       0.2705
+      ],
+      "confidence": 0.996,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.5808,
+       0.2395
+      ],
+      "confidence": 0.939,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.4955,
+       0.2455
+      ],
+      "confidence": 0.996,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ear",
+      "xy": [
+       0.404,
+       0.2671
+      ],
+      "confidence": 0.976,
+      "visible": true
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.5277,
+       0.4162
+      ],
+      "confidence": 0.977,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.4497,
+       0.4307
+      ],
+      "confidence": 0.992,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": [
+       0.5317,
+       0.6408
+      ],
+      "confidence": 0.854,
+      "visible": true
+     },
+     {
+      "name": "right_elbow",
+      "xy": [
+       0.3878,
+       0.6655
+      ],
+      "confidence": 0.981,
+      "visible": true
+     },
+     {
+      "name": "left_wrist",
+      "xy": [
+       0.6726,
+       0.7123
+      ],
+      "confidence": 0.863,
+      "visible": true
+     },
+     {
+      "name": "right_wrist",
+      "xy": [
+       0.6439,
+       0.7493
+      ],
+      "confidence": 0.98,
+      "visible": true
+     },
+     {
+      "name": "left_hip",
+      "xy": [
+       0.5572,
+       0.8221
+      ],
+      "confidence": 0.849,
+      "visible": true
+     },
+     {
+      "name": "right_hip",
+      "xy": [
+       0.4992,
+       0.8313
+      ],
+      "confidence": 0.913,
+      "visible": true
+     },
+     {
+      "name": "left_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {
+     "right_elbow": 106,
+     "left_elbow": 128
+    },
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": 15.6,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": 13.4,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.5568,
+     0.2705
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.921,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.561,
+    "source": "computed"
+   }
+  }
+ ],
+ "action": {
+  "value": "난간 곁에서 가방을 들고 돌아봄",
+  "source": "manual"
+ },
+ "background": {
+  "value": "벚꽃 핀 정원 카페",
+  "source": "manual"
+ },
+ "outfit": {
+  "value": "파란 체크 긴소매 원피스와 베레모",
+  "source": "manual"
+ },
+ "expression": {
+  "value": "차분함",
+  "intensity_percent": 20,
+  "source": "manual"
+ },
+ "palette": {
+  "value": [
+   {
+    "hex": "#827e80",
+    "ratio": 0.273
+   },
+   {
+    "hex": "#4b4d54",
+    "ratio": 0.228
+   },
+   {
+    "hex": "#b5a9a6",
+    "ratio": 0.208
+   },
+   {
+    "hex": "#d8c9c7",
+    "ratio": 0.167
+   },
+   {
+    "hex": "#eae4e5",
+    "ratio": 0.124
+   }
+  ],
+  "source": "auto"
+ },
+ "brightness": {
+  "value": 0.652,
+  "source": "auto"
+ },
+ "saturation": {
+  "value": 0.214,
+  "source": "auto"
+ },
+ "production": {
+  "tool": "ChatGPT image generation (detailed model name not shown)",
+  "group": "set_4",
+  "edit_after": null
+ },
+ "review_note": null
+}

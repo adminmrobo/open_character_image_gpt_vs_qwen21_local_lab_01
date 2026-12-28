@@ -1,0 +1,289 @@
+{
+ "schema_version": "0.2",
+ "id": "o207_teacher",
+ "image": "originals/gpt/o207_teacher.webp",
+ "image_size": [
+  1024,
+  1536
+ ],
+ "coordinate": "normalized_top_left",
+ "characters": [
+  "teacher"
+ ],
+ "ref_age": {
+  "value": 20,
+  "source": "design"
+ },
+ "camera": {
+  "shot": {
+   "value": "knee_up",
+   "ko": "무릎·허벅지 위",
+   "source": "manual"
+  },
+  "height": {
+   "value": "eye_level",
+   "ko": "눈높이",
+   "source": "manual"
+  },
+  "body_direction": {
+   "value": "front",
+   "ko": "정면",
+   "source": "manual"
+  },
+  "gaze": {
+   "value": "viewer",
+   "ko": "보는 사람",
+   "source": "manual"
+  }
+ },
+ "people": [
+  {
+   "character": "teacher",
+   "name_ko": "작화선생",
+   "box": {
+    "value": [
+     0,
+     0.0383,
+     0.9984,
+     0.9946
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.5062,
+       0.2758
+      ],
+      "confidence": 0.998,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.5499,
+       0.231
+      ],
+      "confidence": 0.992,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.4323,
+       0.245
+      ],
+      "confidence": 0.992,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.6328,
+       0.2316
+      ],
+      "confidence": 0.828,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": [
+       0.3506,
+       0.2641
+      ],
+      "confidence": 0.844,
+      "visible": true
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.7361,
+       0.3907
+      ],
+      "confidence": 0.998,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.2722,
+       0.4015
+      ],
+      "confidence": 0.996,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": [
+       0.7249,
+       0.6718
+      ],
+      "confidence": 0.983,
+      "visible": true
+     },
+     {
+      "name": "right_elbow",
+      "xy": [
+       0.3111,
+       0.6715
+      ],
+      "confidence": 0.981,
+      "visible": true
+     },
+     {
+      "name": "left_wrist",
+      "xy": [
+       0.5592,
+       0.4021
+      ],
+      "confidence": 0.969,
+      "visible": true
+     },
+     {
+      "name": "right_wrist",
+      "xy": [
+       0.4881,
+       0.4024
+      ],
+      "confidence": 0.975,
+      "visible": true
+     },
+     {
+      "name": "left_hip",
+      "xy": [
+       0.6177,
+       0.7791
+      ],
+      "confidence": 0.974,
+      "visible": true
+     },
+     {
+      "name": "right_hip",
+      "xy": [
+       0.3324,
+       0.7788
+      ],
+      "confidence": 0.972,
+      "visible": true
+     },
+     {
+      "name": "left_knee",
+      "xy": [
+       0.6202,
+       0.7873
+      ],
+      "confidence": 0.728,
+      "visible": true
+     },
+     {
+      "name": "right_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {
+     "right_elbow": 29,
+     "left_elbow": 24
+    },
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": 2.0,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": -0.1,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.5062,
+     0.2758
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.956,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.998,
+    "source": "computed"
+   }
+  }
+ ],
+ "action": {
+  "value": "앉아서 두 손으로 턱을 괴고 팔을 교차",
+  "source": "manual"
+ },
+ "background": {
+  "value": "흰 바탕, 작은 하트",
+  "source": "manual"
+ },
+ "outfit": {
+  "value": "하늘색 기모노풍 메이드 옷, 고양이 귀 머리띠",
+  "source": "manual"
+ },
+ "expression": {
+  "value": "느긋한 미소",
+  "intensity_percent": 45,
+  "source": "manual"
+ },
+ "palette": {
+  "value": [
+   {
+    "hex": "#abbac6",
+    "ratio": 0.325
+   },
+   {
+    "hex": "#d9dee6",
+    "ratio": 0.187
+   },
+   {
+    "hex": "#fcfbfe",
+    "ratio": 0.178
+   },
+   {
+    "hex": "#6b8092",
+    "ratio": 0.175
+   },
+   {
+    "hex": "#fdfcff",
+    "ratio": 0.135
+   }
+  ],
+  "source": "auto"
+ },
+ "brightness": {
+  "value": 0.833,
+  "source": "auto"
+ },
+ "saturation": {
+  "value": 0.165,
+  "source": "auto"
+ },
+ "production": {
+  "tool": "ChatGPT image generation (detailed model name not shown)",
+  "group": "set_3",
+  "edit_after": null
+ },
+ "review_note": null
+}

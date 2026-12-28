@@ -1,0 +1,283 @@
+{
+ "schema_version": "0.2",
+ "id": "o085_sia",
+ "image": "originals/gpt/o085_sia.webp",
+ "image_size": [
+  1024,
+  1536
+ ],
+ "coordinate": "normalized_top_left",
+ "characters": [
+  "sia"
+ ],
+ "ref_age": {
+  "value": 20,
+  "source": "design"
+ },
+ "camera": {
+  "shot": {
+   "value": "knee_up",
+   "ko": "무릎·허벅지 위",
+   "source": "manual"
+  },
+  "height": {
+   "value": "eye_level",
+   "ko": "눈높이",
+   "source": "manual"
+  },
+  "body_direction": {
+   "value": "three_quarter_screen_right",
+   "ko": "화면 오른쪽으로 비스듬히",
+   "source": "manual"
+  },
+  "gaze": {
+   "value": "viewer",
+   "ko": "보는 사람",
+   "source": "manual"
+  }
+ },
+ "people": [
+  {
+   "character": "sia",
+   "name_ko": "시아",
+   "box": {
+    "value": [
+     0.0655,
+     0.0028,
+     0.9158,
+     0.9944
+    ],
+    "source": "auto"
+   },
+   "joints_coco17": {
+    "source": "auto",
+    "value": [
+     {
+      "name": "nose",
+      "xy": [
+       0.5505,
+       0.2343
+      ],
+      "confidence": 0.998,
+      "visible": true
+     },
+     {
+      "name": "left_eye",
+      "xy": [
+       0.6032,
+       0.1923
+      ],
+      "confidence": 0.998,
+      "visible": true
+     },
+     {
+      "name": "right_eye",
+      "xy": [
+       0.4943,
+       0.2116
+      ],
+      "confidence": 0.975,
+      "visible": true
+     },
+     {
+      "name": "left_ear",
+      "xy": [
+       0.7243,
+       0.1979
+      ],
+      "confidence": 0.98,
+      "visible": true
+     },
+     {
+      "name": "right_ear",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_shoulder",
+      "xy": [
+       0.7448,
+       0.3942
+      ],
+      "confidence": 0.996,
+      "visible": true
+     },
+     {
+      "name": "right_shoulder",
+      "xy": [
+       0.4972,
+       0.3665
+      ],
+      "confidence": 0.992,
+      "visible": true
+     },
+     {
+      "name": "left_elbow",
+      "xy": [
+       0.7249,
+       0.5543
+      ],
+      "confidence": 0.984,
+      "visible": true
+     },
+     {
+      "name": "right_elbow",
+      "xy": [
+       0.3177,
+       0.4141
+      ],
+      "confidence": 0.973,
+      "visible": true
+     },
+     {
+      "name": "left_wrist",
+      "xy": [
+       0.7124,
+       0.6379
+      ],
+      "confidence": 0.979,
+      "visible": true
+     },
+     {
+      "name": "right_wrist",
+      "xy": [
+       0.1709,
+       0.3713
+      ],
+      "confidence": 0.965,
+      "visible": true
+     },
+     {
+      "name": "left_hip",
+      "xy": [
+       0.4872,
+       0.8062
+      ],
+      "confidence": 0.984,
+      "visible": true
+     },
+     {
+      "name": "right_hip",
+      "xy": [
+       0.3471,
+       0.7756
+      ],
+      "confidence": 0.982,
+      "visible": true
+     },
+     {
+      "name": "left_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_knee",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "left_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     },
+     {
+      "name": "right_ankle",
+      "xy": null,
+      "confidence": null,
+      "visible": false
+     }
+    ]
+   },
+   "joint_angles_deg": {
+    "value": {
+     "right_elbow": 135,
+     "left_elbow": 179
+    },
+    "source": "computed"
+   },
+   "shoulder_tilt_deg": {
+    "value": -9.5,
+    "source": "computed"
+   },
+   "hip_tilt_deg": {
+    "value": -18.1,
+    "source": "computed"
+   },
+   "face_position": {
+    "value": [
+     0.5505,
+     0.2343
+    ],
+    "source": "auto"
+   },
+   "frame_height_ratio": {
+    "value": 0.992,
+    "source": "computed"
+   },
+   "frame_width_ratio": {
+    "value": 0.85,
+    "source": "computed"
+   }
+  }
+ ],
+ "action": {
+  "value": "왼손을 앞으로 뻗음, 손바닥에 눈",
+  "source": "manual"
+ },
+ "background": {
+  "value": "전구 켜진 눈길",
+  "source": "manual"
+ },
+ "outfit": {
+  "value": "갈색 코트, 흰 터틀넥, 검은 가죽 짧은 치마",
+  "source": "manual"
+ },
+ "expression": {
+  "value": "활짝 웃음",
+  "intensity_percent": 80,
+  "source": "manual"
+ },
+ "palette": {
+  "value": [
+   {
+    "hex": "#685141",
+    "ratio": 0.263
+   },
+   {
+    "hex": "#29262a",
+    "ratio": 0.255
+   },
+   {
+    "hex": "#b0998a",
+    "ratio": 0.183
+   },
+   {
+    "hex": "#d1cccb",
+    "ratio": 0.178
+   },
+   {
+    "hex": "#eae9e9",
+    "ratio": 0.121
+   }
+  ],
+  "source": "auto"
+ },
+ "brightness": {
+  "value": 0.57,
+  "source": "auto"
+ },
+ "saturation": {
+  "value": 0.292,
+  "source": "auto"
+ },
+ "production": {
+  "tool": "ChatGPT image generation (detailed model name not shown)",
+  "group": "set_2",
+  "edit_after": null
+ },
+ "review_note": null
+}
