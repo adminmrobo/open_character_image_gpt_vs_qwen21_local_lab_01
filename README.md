@@ -1,5 +1,7 @@
 # 같은 장면, GPT 1장과 로컬 Qwen 4장
 
+![무대 위의 네 모델. 왼쪽 구름 화가(GPT)는 한 장을, 오른쪽 컴퓨터 화가(로컬)는 네 장을 그린다](assets/intro/cover.webp)
+
 같은 장면을 GPT와 로컬 Qwen-Image-2.1이 각각 그린 원본을 짝지어 공개합니다. 캐릭터는 연구실이 만든 ref로 알려 주었고, **스타일 조건값은 따로 주지 않은 기본 비교**입니다. 비상업 연구용 자료이고, **이미지는 모두 AI로 만들었습니다.** 등장인물은 모두 가상의 20세 이상 성인입니다.
 
 **웹페이지로 보기: https://adminmrobo.github.io/open_character_image_gpt_vs_qwen21_local_lab_01/**
