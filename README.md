@@ -29,14 +29,14 @@
 
 시험 생성에서 로컬 모델은 참고 이미지의 옷을 결과에 그대로 옮기는 경향을 보였고, 시트의 긴바지가 그리려는 의상과 겹치는 문제가 생겼습니다. 이에 로컬용 전신은 얼굴, 체형, 자세를 유지한 채 하의만 짧은 반바지로, 신발은 맨발로 바꾸어 모든 장면에 동일하게 썼습니다.
 
-**두 모델의 ref는 같은 캐릭터 시트입니다. 다른 것은 전신의 하의와 신발뿐입니다.**
+**두 모델의 ref는 같은 캐릭터 시트입니다. 다른 것은 전신의 하의와 신발뿐입니다.** 아래 전신 그림에서 청록색으로 표시한 곳만 다릅니다. 표시는 설명용으로 덧그린 것이고, 실제로 준 그림은 `refs/` 폴더에 있습니다.
 
 | | 얼굴 (두 모델에 같은 그림) | 전신 · GPT (긴바지, 운동화) | 전신 · 로컬 (반바지, 맨발) | GPT에 준 원본 시트 |
 |---|---|---|---|---|
-| 하루 | <img src="refs/qwen21/haru_face.webp" width="150" alt="하루 얼굴"> | <img src="refs/gpt/haru_body_front.webp" width="100" alt="하루 전신, 긴바지"> | <img src="refs/qwen21/haru_body_shorts.webp" width="100" alt="하루 전신, 반바지"> | [얼굴 세 방향](refs/gpt/haru_face_sheet.webp)<br>[전신 세 방향](refs/gpt/haru_body_sheet.webp) |
-| 시아 | <img src="refs/qwen21/sia_face.webp" width="150" alt="시아 얼굴"> | <img src="refs/gpt/sia_body_front.webp" width="100" alt="시아 전신, 긴바지"> | <img src="refs/qwen21/sia_body_shorts.webp" width="100" alt="시아 전신, 반바지"> | [얼굴 세 방향](refs/gpt/sia_face_sheet.webp)<br>[전신 세 방향](refs/gpt/sia_body_sheet.webp) |
-| 모아 | <img src="refs/qwen21/moa_face.webp" width="150" alt="모아 얼굴"> | <img src="refs/gpt/moa_body_front.webp" width="100" alt="모아 전신, 긴바지"> | <img src="refs/qwen21/moa_body_shorts.webp" width="100" alt="모아 전신, 반바지"> | [얼굴 세 방향](refs/gpt/moa_face_sheet.webp)<br>[전신 세 방향](refs/gpt/moa_body_sheet.webp) |
-| 작화선생 | <img src="refs/qwen21/teacher_face.webp" width="150" alt="작화선생 얼굴"> | <img src="refs/gpt/teacher_body_front.webp" width="100" alt="작화선생 전신, 긴바지"> | <img src="refs/qwen21/teacher_body_shorts.webp" width="100" alt="작화선생 전신, 반바지"> | [얼굴 세 방향](refs/gpt/teacher_face_sheet.webp)<br>[전신 세 방향](refs/gpt/teacher_body_sheet.webp) |
+| 하루 | <img src="refs/qwen21/haru_face.webp" width="150" alt="하루 얼굴"> | <img src="assets/refdiff/haru_gpt.webp" width="100" alt="하루 전신, 긴바지"> | <img src="assets/refdiff/haru_local.webp" width="100" alt="하루 전신, 반바지"> | [얼굴 세 방향](refs/gpt/haru_face_sheet.webp)<br>[전신 세 방향](refs/gpt/haru_body_sheet.webp) |
+| 시아 | <img src="refs/qwen21/sia_face.webp" width="150" alt="시아 얼굴"> | <img src="assets/refdiff/sia_gpt.webp" width="100" alt="시아 전신, 긴바지"> | <img src="assets/refdiff/sia_local.webp" width="100" alt="시아 전신, 반바지"> | [얼굴 세 방향](refs/gpt/sia_face_sheet.webp)<br>[전신 세 방향](refs/gpt/sia_body_sheet.webp) |
+| 모아 | <img src="refs/qwen21/moa_face.webp" width="150" alt="모아 얼굴"> | <img src="assets/refdiff/moa_gpt.webp" width="100" alt="모아 전신, 긴바지"> | <img src="assets/refdiff/moa_local.webp" width="100" alt="모아 전신, 반바지"> | [얼굴 세 방향](refs/gpt/moa_face_sheet.webp)<br>[전신 세 방향](refs/gpt/moa_body_sheet.webp) |
+| 작화선생 | <img src="refs/qwen21/teacher_face.webp" width="150" alt="작화선생 얼굴"> | <img src="assets/refdiff/teacher_gpt.webp" width="100" alt="작화선생 전신, 긴바지"> | <img src="assets/refdiff/teacher_local.webp" width="100" alt="작화선생 전신, 반바지"> | [얼굴 세 방향](refs/gpt/teacher_face_sheet.webp)<br>[전신 세 방향](refs/gpt/teacher_body_sheet.webp) |
 
 GPT에는 세 방향이 그려진 시트를 그대로 주었고, 로컬에는 그 시트에서 정면만 잘라 주었습니다. 여러 사람 장면에서는 전신을 한 장에 모은 [하루 · 모아](refs/qwen21/haru_moa_group_shorts.webp), [하루 · 모아 · 시아](refs/qwen21/haru_moa_sia_group_shorts.webp) 그림을 주었습니다.
 
