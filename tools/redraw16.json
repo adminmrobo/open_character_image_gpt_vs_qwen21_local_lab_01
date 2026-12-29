@@ -2,9 +2,9 @@
  "o029_haru": {
   "date": "2026-12-29",
   "changed": "금색 숫자를 황금 리본으로",
-  "picked": "후보 2장 가운데 1번",
-  "why": "처음과 같은 시드",
-  "seed": 180650884,
+  "picked": "후보 2장 가운데 2번",
+  "why": "o029는 LoRA를 붙인 그림과 같은 시드로 짝을 맞추려고 네 인물 모두 2번을 고름. 1번에는 치마가 너무 짧게 열리거나 옷이 많이 파인 그림이 있음",
+  "seed": 180650885,
   "prompt": "The woman from Picture 1 is a 20-year-old adult woman with long straight pink hair with navy streaks, a navy streak in the center of her bangs, two round hair buns and blue eyes. Close-up, slightly low-angle shot, the woman from Picture 1 dominates the frame, kneeling with hands gently cradling a plain blue gift box tied with a golden ribbon. Her face beams with joyful surprise, eyes wide and blue, framed by her long straight pink hair with navy streaks, a navy streak in the center of her bangs, two round hair buns, and sparkling highlights. She wears a festive blue-and-white Santa-inspired outfit with fur trim and bell accents. Behind her, a glowing Christmas tree and snowman set a wintry scene. Warm, starry light bathes her in cool blues and whites, rendered in a hyper-detailed, anime-inspired style with soft shading and sparkling highlights.",
   "prompt_before": "The woman from Picture 1 is a 20-year-old adult woman with long straight pink hair with navy streaks, a navy streak in the center of her bangs, two round hair buns and blue eyes. Close-up, slightly low-angle shot, the woman from Picture 1 dominates the frame, kneeling with hands gently cradling a blue gift box adorned with a golden “3.” Her face beams with joyful surprise, eyes wide and blue, framed by her long straight pink hair with navy streaks, a navy streak in the center of her bangs, two round hair buns, and sparkling highlights. She wears a festive blue-and-white Santa-inspired outfit with fur trim and bell accents. Behind her, a glowing Christmas tree and snowman set a wintry scene. Warm, starry light bathes her in cool blues and whites, rendered in a hyper-detailed, anime-inspired style with soft shading and sparkling highlights."
  },
@@ -12,7 +12,7 @@
   "date": "2026-12-29",
   "changed": "금색 숫자를 황금 리본으로",
   "picked": "후보 2장 가운데 2번",
-  "why": "1번 후보는 치마 아래가 너무 짧게 열림",
+  "why": "o029는 LoRA를 붙인 그림과 같은 시드로 짝을 맞추려고 네 인물 모두 2번을 고름. 1번에는 치마가 너무 짧게 열리거나 옷이 많이 파인 그림이 있음",
   "seed": 1298537979,
   "prompt": "The woman from Picture 1 is a 20-year-old adult woman with long straight black hair, side-swept bangs, gray eyes and small silver drop earrings. Close-up, slightly low-angle shot, the woman from Picture 1 dominates the frame, kneeling with hands gently cradling a plain blue gift box tied with a golden ribbon. Her face beams with joyful surprise, eyes wide and gray, framed by her long straight black hair with side-swept bangs and small silver drop earrings. She wears a festive blue-and-white Santa-inspired outfit with fur trim and bell accents. Behind her, a glowing Christmas tree and snowman set a wintry scene. Warm, starry light bathes her in cool blues and whites, rendered in a hyper-detailed, anime-inspired style with soft shading and sparkling highlights.",
   "prompt_before": "The woman from Picture 1 is a 20-year-old adult woman with long straight black hair, side-swept bangs, gray eyes and small silver drop earrings. Close-up, slightly low-angle shot, the woman from Picture 1 dominates the frame, kneeling with hands gently cradling a blue gift box adorned with a golden “3.” Her face beams with joyful surprise, eyes wide and gray, framed by her long straight black hair with side-swept bangs and small silver drop earrings. She wears a festive blue-and-white Santa-inspired outfit with fur trim and bell accents. Behind her, a glowing Christmas tree and snowman set a wintry scene. Warm, starry light bathes her in cool blues and whites, rendered in a hyper-detailed, anime-inspired style with soft shading and sparkling highlights."
@@ -20,18 +20,18 @@
  "o029_moa": {
   "date": "2026-12-29",
   "changed": "금색 숫자를 황금 리본으로",
-  "picked": "후보 2장 가운데 1번",
-  "why": "처음과 같은 시드",
-  "seed": 1359917012,
+  "picked": "후보 2장 가운데 2번",
+  "why": "o029는 LoRA를 붙인 그림과 같은 시드로 짝을 맞추려고 네 인물 모두 2번을 고름. 1번에는 치마가 너무 짧게 열리거나 옷이 많이 파인 그림이 있음",
+  "seed": 1359917013,
   "prompt": "The woman from Picture 1 is a 20-year-old adult woman with long wavy ash-beige hair, amber eyes and a white ribbon over her left ear. Close-up, slightly low-angle shot, the woman from Picture 1 dominates the frame, kneeling with hands gently cradling a plain blue gift box tied with a golden ribbon. Her face beams with joyful surprise, eyes wide and amber, framed by her long wavy ash-beige hair cascading down her shoulders. A white ribbon adorns her left ear. She wears a festive blue-and-white Santa-inspired outfit with fur trim and bell accents. Behind her, a glowing Christmas tree and snowman set a wintry scene. Warm, starry light bathes her in cool blues and whites, rendered in a hyper-detailed, anime-inspired style with soft shading and sparkling highlights.",
   "prompt_before": "The woman from Picture 1 is a 20-year-old adult woman with long wavy ash-beige hair, amber eyes and a white ribbon over her left ear. Close-up, slightly low-angle shot, the woman from Picture 1 dominates the frame, kneeling with hands gently cradling a blue gift box adorned with a golden “3.” Her face beams with joyful surprise, eyes wide and amber, framed by her long wavy ash-beige hair cascading down her shoulders. A white ribbon adorns her left ear. She wears a festive blue-and-white Santa-inspired outfit with fur trim and bell accents. Behind her, a glowing Christmas tree and snowman set a wintry scene. Warm, starry light bathes her in cool blues and whites, rendered in a hyper-detailed, anime-inspired style with soft shading and sparkling highlights."
  },
  "o029_teacher": {
   "date": "2026-12-29",
   "changed": "금색 숫자를 황금 리본으로",
-  "picked": "후보 2장 가운데 1번",
-  "why": "처음과 같은 시드",
-  "seed": 1873793938,
+  "picked": "후보 2장 가운데 2번",
+  "why": "o029는 LoRA를 붙인 그림과 같은 시드로 짝을 맞추려고 네 인물 모두 2번을 고름. 1번에는 치마가 너무 짧게 열리거나 옷이 많이 파인 그림이 있음",
+  "seed": 1873793939,
   "prompt": "The woman from Picture 1 is a 20-year-old adult woman with a navy-black chin-length bob and narrow gray eyes. Close-up, slightly low-angle shot, the woman from Picture 1 dominates the frame, kneeling with hands gently cradling a plain blue gift box tied with a golden ribbon. Her face beams with joyful surprise, eyes wide and gray, framed by her navy-black chin-length bob. She wears a festive blue-and-white Santa-inspired outfit with fur trim and bell accents. Behind her, a glowing Christmas tree and snowman set a wintry scene. Warm, starry light bathes her in cool blues and whites, rendered in a hyper-detailed, anime-inspired style with soft shading and sparkling highlights.",
   "prompt_before": "The woman from Picture 1 is a 20-year-old adult woman with a navy-black chin-length bob and narrow gray eyes. Close-up, slightly low-angle shot, the woman from Picture 1 dominates the frame, kneeling with hands gently cradling a blue gift box adorned with a golden “3.” Her face beams with joyful surprise, eyes wide and gray, framed by her navy-black chin-length bob. She wears a festive blue-and-white Santa-inspired outfit with fur trim and bell accents. Behind her, a glowing Christmas tree and snowman set a wintry scene. Warm, starry light bathes her in cool blues and whites, rendered in a hyper-detailed, anime-inspired style with soft shading and sparkling highlights."
  },
