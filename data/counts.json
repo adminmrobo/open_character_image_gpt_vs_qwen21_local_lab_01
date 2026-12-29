@@ -3,11 +3,12 @@
  "one": 301,
  "many": 9,
  "local": 1213,
- "pub": 1197,
- "priv": 16,
- "big": 1197,
+ "pub": 1213,
+ "priv": 0,
+ "big": 1213,
  "small": 0,
  "keep": 178,
  "diff": 132,
- "mix": 13
+ "mix": 13,
+ "redrawn": 16
 }
