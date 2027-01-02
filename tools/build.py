@@ -69,3 +69,5 @@ N = dict(scenes=len(cards), one=len(one), many=len(many), local=len(lp), pub=npu
 T = open(J("tools/page.html"), encoding="utf-8").read()
 for k, v in dict(N, rows="\n".join(map(row, one)), rows_many="\n".join(map(row, many)), shots="".join(f"<option>{s}</option>" for s in shots)).items(): T = T.replace("{{" + k + "}}", f"{v:,}" if isinstance(v, int) else v)
 open(J("index.html"), "w", encoding="utf-8").write(T); print(N, collections.Counter(c["of"] for c in cards))
+
+import subprocess, sys; subprocess.run([sys.executable, J("tools/build_manga.py")], check=True)  # 만화 대시보드 · 펼쳐보기
